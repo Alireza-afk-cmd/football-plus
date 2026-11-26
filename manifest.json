@@ -1,0 +1,9 @@
+{
+  "name": "فوتبال پلاس",
+  "short_name": "فوتبال پلاس",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#06152B",
+  "theme_color": "#06152B",
+  "description": "برنامه مسابقات، نتایج و اخبار فوتبال"
+}
