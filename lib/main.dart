@@ -30,7 +30,7 @@ class MainShell extends StatefulWidget {
 }
 class _MainShellState extends State<MainShell> {
   int selected = 0;
-  final pages = const [HomePage(), MatchesPage(), ResultsPage(), NewsPage(), PostersPage()];
+  final pages = const [HomePage(), MatchesPage(), ResultsPage(), NewsPage(), PostersPage(), AdminPage()];
   @override
   Widget build(BuildContext context) => Scaffold(
     body: SafeArea(child: pages[selected]),
@@ -45,6 +45,7 @@ class _MainShellState extends State<MainShell> {
         NavigationDestination(icon: Icon(Icons.emoji_events_outlined), label: 'نتایج'),
         NavigationDestination(icon: Icon(Icons.newspaper_outlined), label: 'اخبار'),
         NavigationDestination(icon: Icon(Icons.image_outlined), label: 'پوسترها'),
+        NavigationDestination(icon: Icon(Icons.admin_panel_settings_outlined), label: 'مدیریت'),
       ],
     ),
   );
@@ -194,3 +195,198 @@ class InfoNote extends StatelessWidget {
       Expanded(child: Text(text, style: const TextStyle(color: Color(0xFFE9DDAF), height: 1.6, fontSize: 12)))
     ]));
 }
+
+
+// پنل مدیریت آزمایشی: اطلاعات فعلاً فقط در حافظه همین برنامه نگهداری می‌شوند.
+class AdminPage extends StatefulWidget {
+  const AdminPage({super.key});
+
+  @override
+  State<AdminPage> createState() => _AdminPageState();
+}
+
+class _AdminPageState extends State<AdminPage> {
+  final List<String> matches = [];
+  final List<String> pendingNews = [];
+
+  final TextEditingController homeController = TextEditingController();
+  final TextEditingController awayController = TextEditingController();
+  final TextEditingController timeController = TextEditingController();
+  final TextEditingController newsController = TextEditingController();
+
+  @override
+  void dispose() {
+    homeController.dispose();
+    awayController.dispose();
+    timeController.dispose();
+    newsController.dispose();
+    super.dispose();
+  }
+
+  void addMatch() {
+    final home = homeController.text.trim();
+    final away = awayController.text.trim();
+    final time = timeController.text.trim();
+
+    if (home.isEmpty || away.isEmpty || time.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('نام هر دو تیم و ساعت بازی را وارد کن.')),
+      );
+      return;
+    }
+
+    setState(() {
+      matches.add('$home  -  $away  |  $time');
+      homeController.clear();
+      awayController.clear();
+      timeController.clear();
+    });
+  }
+
+  void addNews() {
+    final news = newsController.text.trim();
+    if (news.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('متن خبر را وارد کن.')),
+      );
+      return;
+    }
+
+    setState(() {
+      pendingNews.add(news);
+      newsController.clear();
+    });
+  }
+
+  void approveNews(int index) {
+    setState(() {
+      pendingNews.removeAt(index);
+    });
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('خبر در این نمونه تأیید شد.')),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) => ListView(
+        padding: const EdgeInsets.all(18),
+        children: [
+          const BrandHeader(subtitle: 'مدیریت محتوای فوتبال پلاس'),
+          const SizedBox(height: 18),
+          Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: gold.withOpacity(.09),
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(color: gold.withOpacity(.35)),
+            ),
+            child: const Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(Icons.info_outline, color: gold),
+                SizedBox(width: 10),
+                Expanded(
+                  child: Text(
+                    'این پنل فعلاً نمونه اولیه است. اطلاعات فقط روی همین اجرای برنامه باقی می‌مانند و هنوز به سایت یا دستگاه‌های دیگر ارسال نمی‌شوند. ورود امن مدیر و پایگاه داده در مرحله بعد اضافه می‌شود.',
+                    style: TextStyle(color: Color(0xFFE9DDAF), height: 1.6),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 22),
+          const SectionTitle('ثبت مسابقه'),
+          const SizedBox(height: 12),
+          _adminField(homeController, 'تیم میزبان'),
+          const SizedBox(height: 9),
+          _adminField(awayController, 'تیم مهمان'),
+          const SizedBox(height: 9),
+          _adminField(timeController, 'ساعت بازی؛ مثال ۲۰:۳۰'),
+          const SizedBox(height: 10),
+          FilledButton.icon(
+            onPressed: addMatch,
+            icon: const Icon(Icons.add),
+            label: const Text('ثبت مسابقه'),
+          ),
+          const SizedBox(height: 12),
+          if (matches.isEmpty)
+            const Text('هنوز مسابقه‌ای در این نمونه ثبت نشده است.',
+                style: TextStyle(color: muted))
+          else
+            ...matches.asMap().entries.map(
+                  (entry) => Card(
+                    color: panel,
+                    child: ListTile(
+                      title: Text(entry.value),
+                      trailing: IconButton(
+                        tooltip: 'حذف',
+                        icon: const Icon(Icons.delete_outline, color: Colors.redAccent),
+                        onPressed: () => setState(() => matches.removeAt(entry.key)),
+                      ),
+                    ),
+                  ),
+                ),
+          const SizedBox(height: 24),
+          const SectionTitle('ارسال خبر برای تأیید مدیر'),
+          const SizedBox(height: 12),
+          _adminField(newsController, 'متن خبر', maxLines: 3),
+          const SizedBox(height: 10),
+          FilledButton.icon(
+            onPressed: addNews,
+            icon: const Icon(Icons.send_outlined),
+            label: const Text('ارسال به صف بررسی'),
+          ),
+          const SizedBox(height: 12),
+          if (pendingNews.isEmpty)
+            const Text('خبر در انتظار تأیید وجود ندارد.',
+                style: TextStyle(color: muted))
+          else
+            ...pendingNews.asMap().entries.map(
+                  (entry) => Card(
+                    color: panel,
+                    child: Padding(
+                      padding: const EdgeInsets.all(12),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(entry.value),
+                          const SizedBox(height: 10),
+                          Row(
+                            children: [
+                              FilledButton.tonal(
+                                onPressed: () => approveNews(entry.key),
+                                child: const Text('تأیید'),
+                              ),
+                              const SizedBox(width: 8),
+                              TextButton(
+                                onPressed: () => setState(
+                                  () => pendingNews.removeAt(entry.key),
+                                ),
+                                child: const Text('رد و حذف'),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+        ],
+      );
+}
+
+Widget _adminField(
+  TextEditingController controller,
+  String label, {
+  int maxLines = 1,
+}) =>
+    TextField(
+      controller: controller,
+      maxLines: maxLines,
+      decoration: InputDecoration(
+        labelText: label,
+        filled: true,
+        fillColor: panel,
+        border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
+      ),
+    );
