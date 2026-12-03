@@ -112,13 +112,130 @@ class HomePage extends StatelessWidget {
   }
 }
 
-class MatchesPage extends StatelessWidget {
+class MatchesPage extends StatefulWidget {
   const MatchesPage({super.key});
+
   @override
-  Widget build(BuildContext context) => const ContentPage(title: 'برنامه بازی‌ها', subtitle: 'مسابقات امروز و روزهای آینده',
-    icon: Icons.calendar_month, message: 'هنوز مسابقه‌ای ثبت نشده است.',
-    detail: 'پس از اتصال منبع معتبر مسابقات، نام تیم‌ها، لوگوها و ساعت بازی‌ها به وقت تهران اینجا نمایش داده می‌شود.');
+  State<MatchesPage> createState() => _MatchesPageState();
 }
+
+class _MatchesPageState extends State<MatchesPage>
+    with SingleTickerProviderStateMixin {
+  late final TabController _tabController;
+
+  @override
+  void initState() {
+    super.initState();
+    _tabController = TabController(length: 3, vsync: this);
+  }
+
+  @override
+  void dispose() {
+    _tabController.dispose();
+    super.dispose();
+  }
+
+  Widget _emptyState(String title, String description) {
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: Container(
+          width: double.infinity,
+          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 30),
+          decoration: BoxDecoration(
+            color: panel,
+            borderRadius: BorderRadius.circular(22),
+            border: Border.all(color: Colors.white10),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Icon(Icons.sports_soccer, size: 48, color: gold),
+              const SizedBox(height: 14),
+              Text(
+                title,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontSize: 17,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                description,
+                textAlign: TextAlign.center,
+                style: const TextStyle(color: muted, height: 1.7),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        const BrandHeader(subtitle: 'مسابقات امروز و روزهای آینده'),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 18, 16, 10),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'برنامه بازی‌ها',
+                style: TextStyle(fontSize: 23, fontWeight: FontWeight.w900),
+              ),
+              const SizedBox(height: 14),
+              Container(
+                decoration: BoxDecoration(
+                  color: panel,
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child: TabBar(
+                  controller: _tabController,
+                  indicator: BoxDecoration(
+                    color: gold.withOpacity(.18),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  labelColor: gold,
+                  unselectedLabelColor: muted,
+                  dividerColor: Colors.transparent,
+                  tabs: const [
+                    Tab(text: 'امروز'),
+                    Tab(text: 'فردا'),
+                    Tab(text: 'همه بازی‌ها'),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+        Expanded(
+          child: TabBarView(
+            controller: _tabController,
+            children: [
+              _emptyState(
+                'بازی‌های امروز هنوز بارگذاری نشده‌اند',
+                'پس از اتصال منبع معتبر مسابقات، نام تیم‌ها، لوگوها، نام لیگ و ساعت بازی‌ها به وقت تهران در این قسمت نمایش داده می‌شوند.',
+              ),
+              _emptyState(
+                'برنامه فردا در دسترس نیست',
+                'با اتصال منبع داده فوتبال، مسابقات فردا به‌صورت خودکار در این قسمت قرار می‌گیرند.',
+              ),
+              _emptyState(
+                'هنوز مسابقه‌ای برای نمایش نداریم',
+                'در این قسمت برنامه مسابقات امروز و روزهای آینده از لیگ‌های انتخابی فوتبال پلاس نمایش داده خواهد شد.',
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
 class ResultsPage extends StatelessWidget {
   const ResultsPage({super.key});
   @override
