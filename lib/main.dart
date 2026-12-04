@@ -240,6 +240,41 @@ class _MatchesPageState extends State<MatchesPage>
     );
   }
 
+  Widget _emptyState(String title, String detail) {
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(24),
+        child: Container(
+          width: double.infinity,
+          padding: const EdgeInsets.all(22),
+          decoration: BoxDecoration(
+            color: panel,
+            borderRadius: BorderRadius.circular(20),
+            border: Border.all(color: Colors.white10),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Icon(Icons.sports_soccer, color: gold, size: 42),
+              const SizedBox(height: 14),
+              Text(
+                title,
+                textAlign: TextAlign.center,
+                style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                detail,
+                textAlign: TextAlign.center,
+                style: const TextStyle(color: muted, height: 1.6),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
   Widget _matchList(List<dynamic> fixtures) {
     if (fixtures.isEmpty) {
       return _emptyState(
