@@ -8,10 +8,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: football-data
-  cancel-in-progress: false
-
 jobs:
   update-fixtures:
     runs-on: ubuntu-latest
@@ -20,12 +16,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.10"
 
-      - name: Download recent results and upcoming fixtures
+      - name: Fetch today's and tomorrow's fixtures
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: |
@@ -45,8 +41,9 @@ jobs:
           tehran = ZoneInfo("Asia/Tehran")
           today = datetime.now(tehran).date()
 
-          # Seven previous days, today, and tomorrow.
-         for offset in (0, 1):
+          # The free API plan supports the current date and nearby dates.
+          # Fetch today and tomorrow only.
+          for offset in (0, 1):
               match_date = today + timedelta(days=offset)
 
               params = urllib.parse.urlencode({
@@ -86,18 +83,19 @@ jobs:
                   encoding="utf-8"
               )
 
-              print(f"Saved {len(output['results'])} fixtures for {match_date}")
-
+              print(
+                  f"Saved {len(output['results'])} fixtures for {match_date}"
+              )
           PY
 
-      - name: Save updated data
+      - name: Commit updated fixture files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/fixtures/
-          if ! git diff --cached --quiet; then
-            git commit -m "Update football fixtures and results"
-            git push
+          if git diff --cached --quiet; then
+            echo "No fixture changes to commit."
           else
-            echo "No changes to save"
+            git commit -m "Update football fixtures"
+            git push
           fi
