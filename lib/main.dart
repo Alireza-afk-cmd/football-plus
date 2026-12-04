@@ -465,12 +465,339 @@ class _MatchesPageState extends State<MatchesPage>
   }
 }
 
-class ResultsPage extends StatelessWidget {
+class ResultsPage extends StatefulWidget {
   const ResultsPage({super.key});
+
   @override
-  Widget build(BuildContext context) => const ContentPage(title: 'نتایج مسابقات', subtitle: 'نتایج نهایی و بازی‌های گذشته',
-    icon: Icons.emoji_events, message: 'نتیجه‌ای برای نمایش وجود ندارد.',
-    detail: 'نتایج پس از دریافت و تأیید اطلاعات از منبع ورزشی نمایش داده خواهند شد.');
+  State<ResultsPage> createState() => _ResultsPageState();
+}
+
+class _ResultsPageState extends State<ResultsPage> {
+  late Future<List<Map<String, dynamic>>> _resultsFuture;
+
+  DateTime get _tehranToday =>
+      DateTime.now().toUtc().add(const Duration(hours: 3, minutes: 30));
+
+  String _dateKey(DateTime date) =>
+      '${date.year.toString().padLeft(4, '0')}-'
+      '${date.month.toString().padLeft(2, '0')}-'
+      '${date.day.toString().padLeft(2, '0')}';
+
+  @override
+  void initState() {
+    super.initState();
+    _resultsFuture = _loadResults();
+  }
+
+  Future<List<Map<String, dynamic>>> _loadResults() async {
+    final today = DateTime(
+      _tehranToday.year,
+      _tehranToday.month,
+      _tehranToday.day,
+    );
+
+    Future<List<Map<String, dynamic>>> loadDay(DateTime day) async {
+      final date = _dateKey(day);
+      try {
+        final uri = Uri.base.resolve('data/fixtures/$date.json');
+        final response =
+            await http.get(uri).timeout(const Duration(seconds: 20));
+        if (response.statusCode != 200) return [];
+
+        final decoded = jsonDecode(utf8.decode(response.bodyBytes));
+        if (decoded is! Map || decoded['results'] is! List) return [];
+
+        const finishedStatuses = {'FT', 'AET', 'PEN'};
+        final fixtures = decoded['results'] as List;
+        return fixtures
+            .where((item) {
+              final status =
+                  item['fixture']?['status']?['short']?.toString() ?? '';
+              return finishedStatuses.contains(status);
+            })
+            .map<Map<String, dynamic>>((item) => {
+                  'date': date,
+                  'fixture': Map<String, dynamic>.from(item as Map),
+                })
+            .toList();
+      } catch (_) {
+        // اگر فایل یک روز هنوز منتشر نشده باشد، نتایج روزهای دیگر نمایش داده می‌شوند.
+        return [];
+      }
+    }
+
+    final days = List.generate(
+      7,
+      (index) => today.subtract(Duration(days: index + 1)),
+    );
+    final dailyResults = await Future.wait(days.map(loadDay));
+    return dailyResults.expand((items) => items).toList();
+  }
+
+  String _persianTeamName(String name) {
+    const names = <String, String>{
+      'real madrid': 'رئال مادرید',
+      'barcelona': 'بارسلونا',
+      'atletico madrid': 'اتلتیکو مادرید',
+      'manchester city': 'منچسترسیتی',
+      'manchester united': 'منچستریونایتد',
+      'liverpool': 'لیورپول',
+      'arsenal': 'آرسنال',
+      'chelsea': 'چلسی',
+      'tottenham': 'تاتنهام',
+      'tottenham hotspur': 'تاتنهام',
+      'newcastle': 'نیوکاسل',
+      'newcastle united': 'نیوکاسل',
+      'paris saint germain': 'پاری‌سن‌ژرمن',
+      'paris saint-germain': 'پاری‌سن‌ژرمن',
+      'bayern munich': 'بایرن مونیخ',
+      'borussia dortmund': 'بوروسیا دورتموند',
+      'bayer leverkusen': 'بایر لورکوزن',
+      'inter': 'اینتر',
+      'inter milan': 'اینتر',
+      'ac milan': 'آث میلان',
+      'juventus': 'یوونتوس',
+      'napoli': 'ناپولی',
+      'roma': 'رم',
+      'lazio': 'لاتزیو',
+      'ajax': 'آژاکس',
+      'benfica': 'بنفیکا',
+      'porto': 'پورتو',
+      'sporting cp': 'اسپورتینگ',
+      'celtic': 'سلتیک',
+      'rangers': 'رنجرز',
+      'persepolis': 'پرسپولیس',
+      'esteghlal': 'استقلال',
+      'sepahan': 'سپاهان',
+      'tractor': 'تراکتور',
+      'teraktor': 'تراکتور',
+      'foolad': 'فولاد',
+      'zob ahan': 'ذوب‌آهن',
+      'gol gohar': 'گل‌گهر',
+      'malavan': 'ملوان',
+      'al hilal': 'الهلال',
+      'al-nassr': 'النصر',
+      'al nassr': 'النصر',
+      'al ahli': 'الاهلی',
+      'al ittihad': 'الاتحاد',
+    };
+    return names[name.trim().toLowerCase()] ?? name;
+  }
+
+  String _persianLeagueName(String name) {
+    const leagues = <String, String>{
+      'premier league': 'لیگ برتر انگلیس',
+      'la liga': 'لالیگا',
+      'serie a': 'سری آ ایتالیا',
+      'bundesliga': 'بوندسلیگا',
+      'ligue 1': 'لوشامپیونه فرانسه',
+      'uefa champions league': 'لیگ قهرمانان اروپا',
+      'afc champions league': 'لیگ قهرمانان آسیا',
+      'persian gulf pro league': 'لیگ برتر ایران',
+      'iran pro league': 'لیگ برتر ایران',
+      'fifa world cup': 'جام جهانی',
+    };
+    return leagues[name.trim().toLowerCase()] ?? name;
+  }
+
+  Widget _resultTeam(dynamic team, String fallback) {
+    final name = _persianTeamName(team?['name']?.toString() ?? fallback);
+    final logo = team?['logo']?.toString() ?? '';
+    return Expanded(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (logo.isNotEmpty)
+            Image.network(
+              logo,
+              width: 40,
+              height: 40,
+              fit: BoxFit.contain,
+              errorBuilder: (_, __, ___) => const Icon(
+                Icons.shield_outlined,
+                color: muted,
+                size: 34,
+              ),
+            )
+          else
+            const Icon(Icons.shield_outlined, color: muted, size: 34),
+          const SizedBox(height: 7),
+          Text(
+            name,
+            textAlign: TextAlign.center,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(fontWeight: FontWeight.bold),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _resultCard(Map<String, dynamic> entry) {
+    final item = entry['fixture'] as Map<String, dynamic>;
+    final league = _persianLeagueName(
+      item['league']?['name']?.toString() ?? 'لیگ نامشخص',
+    );
+    final home = item['teams']?['home'];
+    final away = item['teams']?['away'];
+    final homeGoals = item['goals']?['home'] ?? 0;
+    final awayGoals = item['goals']?['away'] ?? 0;
+
+    return Container(
+      margin: const EdgeInsets.only(bottom: 11),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: panel,
+        borderRadius: BorderRadius.circular(17),
+        border: Border.all(color: Colors.white10),
+      ),
+      child: Column(
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.emoji_events_outlined, color: gold, size: 16),
+              const SizedBox(width: 7),
+              Expanded(
+                child: Text(
+                  league,
+                  style: const TextStyle(color: muted, fontSize: 12),
+                ),
+              ),
+              Text(
+                entry['date'].toString(),
+                style: const TextStyle(color: muted, fontSize: 11),
+              ),
+            ],
+          ),
+          const Divider(color: Colors.white12, height: 22),
+          Row(
+            children: [
+              _resultTeam(home, 'تیم میزبان'),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 10),
+                child: Text(
+                  '$homeGoals - $awayGoals',
+                  style: const TextStyle(
+                    color: gold,
+                    fontSize: 19,
+                    fontWeight: FontWeight.w900,
+                  ),
+                ),
+              ),
+              _resultTeam(away, 'تیم مهمان'),
+            ],
+          ),
+          const SizedBox(height: 8),
+          const Text(
+            'پایان مسابقه',
+            style: TextStyle(color: muted, fontSize: 11),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _emptyResults(String title, String detail) => Center(
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(22),
+            decoration: BoxDecoration(
+              color: panel,
+              borderRadius: BorderRadius.circular(20),
+              border: Border.all(color: Colors.white10),
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const Icon(Icons.emoji_events_outlined, color: gold, size: 42),
+                const SizedBox(height: 14),
+                Text(
+                  title,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  detail,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(color: muted, height: 1.6),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        const BrandHeader(subtitle: 'نتایج نهایی مسابقات روزهای گذشته'),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 18, 16, 8),
+          child: Row(
+            children: [
+              const Expanded(
+                child: Text(
+                  'نتایج مسابقات',
+                  style: TextStyle(fontSize: 23, fontWeight: FontWeight.w900),
+                ),
+              ),
+              IconButton(
+                tooltip: 'بروزرسانی نتایج',
+                onPressed: () {
+                  setState(() => _resultsFuture = _loadResults());
+                },
+                icon: const Icon(Icons.refresh, color: gold),
+              ),
+            ],
+          ),
+        ),
+        Expanded(
+          child: FutureBuilder<List<Map<String, dynamic>>>(
+            future: _resultsFuture,
+            builder: (context, snapshot) {
+              if (snapshot.connectionState == ConnectionState.waiting) {
+                return const Center(
+                  child: CircularProgressIndicator(color: gold),
+                );
+              }
+              if (snapshot.hasError) {
+                return _emptyResults(
+                  'دریافت نتایج ناموفق بود',
+                  'لطفاً اتصال اینترنت را بررسی کن و دوباره تلاش کن.',
+                );
+              }
+              final results = snapshot.data ?? [];
+              if (results.isEmpty) {
+                return _emptyResults(
+                  'نتیجه‌ای برای نمایش پیدا نشد',
+                  'نتایج مسابقات تمام‌شده در ۷ روز گذشته، پس از دریافت اطلاعات از منبع ورزشی اینجا نمایش داده می‌شوند.',
+                );
+              }
+              return RefreshIndicator(
+                onRefresh: () async {
+                  setState(() => _resultsFuture = _loadResults());
+                  await _resultsFuture;
+                },
+                child: ListView.builder(
+                  padding: const EdgeInsets.fromLTRB(16, 4, 16, 20),
+                  itemCount: results.length,
+                  itemBuilder: (context, index) => _resultCard(results[index]),
+                ),
+              );
+            },
+          ),
+        ),
+      ],
+    );
+  }
 }
 class NewsPage extends StatelessWidget {
   const NewsPage({super.key});
