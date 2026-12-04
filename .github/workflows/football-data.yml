@@ -46,7 +46,7 @@ jobs:
           today = datetime.now(tehran).date()
 
           # Seven previous days, today, and tomorrow.
-          for offset in range(-7, 2):
+         for offset in (0, 1):
               match_date = today + timedelta(days=offset)
 
               params = urllib.parse.urlencode({
