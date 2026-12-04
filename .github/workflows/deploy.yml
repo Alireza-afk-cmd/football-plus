@@ -34,11 +34,23 @@ jobs:
           fi
           flutter create --platforms=web --project-name football_plus .
 
+      - name: Add HTTP package
+        run: flutter pub add http
+
       - name: Install dependencies
         run: flutter pub get
 
       - name: Build Web
         run: flutter build web --release --base-href /football-plus/
+
+      - name: Copy fixture data
+        run: |
+          mkdir -p build/web/data/fixtures
+          if [ ! -d data/fixtures ]; then
+            echo "data/fixtures folder was not found"
+            exit 1
+          fi
+          cp -R data/fixtures/. build/web/data/fixtures/
 
       - name: Upload Pages
         uses: actions/upload-pages-artifact@v3
