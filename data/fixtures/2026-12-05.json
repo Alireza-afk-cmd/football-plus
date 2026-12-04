@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "Asia/Tehran",
-  "fetched_at": "2026-12-04T16:32:05.250577+03:30",
+  "fetched_at": "2026-12-04T19:23:15.302102+03:30",
   "results": [
     {
       "fixture": {
@@ -28607,6 +28607,76 @@
           "id": 15584,
           "name": "Zambia W",
           "logo": "https://media.api-sports.io/football/teams/15584.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1644943,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-05T16:30:00+03:30",
+        "timestamp": 1796475600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 424,
+        "name": "Ligue 1",
+        "country": "Congo-DR",
+        "logo": "https://media.api-sports.io/football/leagues/424.png",
+        "flag": "https://media.api-sports.io/flags/cd.svg",
+        "season": 2026,
+        "round": "Regular Season - 9",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 8112,
+          "name": "Sanga Balende",
+          "logo": "https://media.api-sports.io/football/teams/8112.png",
+          "winner": null
+        },
+        "away": {
+          "id": 28512,
+          "name": "Butras",
+          "logo": "https://media.api-sports.io/football/teams/28512.png",
           "winner": null
         }
       },
@@ -62655,6 +62725,76 @@
     },
     {
       "fixture": {
+        "id": 1654242,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-05T20:00:00+03:30",
+        "timestamp": 1796488200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 403,
+        "name": "Ligue 1",
+        "country": "Senegal",
+        "logo": "https://media.api-sports.io/football/leagues/403.png",
+        "flag": "https://media.api-sports.io/flags/sn.svg",
+        "season": 2026,
+        "round": "Regular Season - 8",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5290,
+          "name": "La Linguère",
+          "logo": "https://media.api-sports.io/football/teams/5290.png",
+          "winner": null
+        },
+        "away": {
+          "id": 13172,
+          "name": "DSC",
+          "logo": "https://media.api-sports.io/football/teams/13172.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1634797,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -66617,6 +66757,76 @@
           "id": 1774,
           "name": "Slovenia W",
           "logo": "https://media.api-sports.io/football/teams/1774.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1654243,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-05T20:30:00+03:30",
+        "timestamp": 1796490000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 403,
+        "name": "Ligue 1",
+        "country": "Senegal",
+        "logo": "https://media.api-sports.io/football/leagues/403.png",
+        "flag": "https://media.api-sports.io/flags/sn.svg",
+        "season": 2026,
+        "round": "Regular Season - 8",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 25070,
+          "name": "Wally Daan",
+          "logo": "https://media.api-sports.io/football/teams/25070.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5293,
+          "name": "Pikine",
+          "logo": "https://media.api-sports.io/football/teams/5293.png",
           "winner": null
         }
       },
