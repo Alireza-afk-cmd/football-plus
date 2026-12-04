@@ -1,4 +1,7 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
+import 'package:http/http.dart' as http;
 
 void main() => runApp(const FootballPlusApp());
 
@@ -122,11 +125,43 @@ class MatchesPage extends StatefulWidget {
 class _MatchesPageState extends State<MatchesPage>
     with SingleTickerProviderStateMixin {
   late final TabController _tabController;
+  late Future<Map<String, List<dynamic>>> _fixturesFuture;
+
+  String _dateKey(DateTime date) =>
+      '${date.year.toString().padLeft(4, '0')}-'
+      '${date.month.toString().padLeft(2, '0')}-'
+      '${date.day.toString().padLeft(2, '0')}';
+
+  DateTime get _tehranToday =>
+      DateTime.now().toUtc().add(const Duration(hours: 3, minutes: 30));
 
   @override
   void initState() {
     super.initState();
     _tabController = TabController(length: 3, vsync: this);
+    _fixturesFuture = _loadFixtures();
+  }
+
+  Future<Map<String, List<dynamic>>> _loadFixtures() async {
+    final today = DateTime(_tehranToday.year, _tehranToday.month, _tehranToday.day);
+    final tomorrow = today.add(const Duration(days: 1));
+
+    Future<List<dynamic>> loadDay(DateTime day) async {
+      final date = _dateKey(day);
+      final uri = Uri.base.resolve('data/fixtures/$date.json');
+      final response = await http.get(uri).timeout(const Duration(seconds: 20));
+      if (response.statusCode != 200) {
+        throw Exception('فایل مسابقات $date پیدا نشد (${response.statusCode})');
+      }
+      final decoded = jsonDecode(utf8.decode(response.bodyBytes));
+      if (decoded is! Map || decoded['results'] is! List) {
+        throw const FormatException('ساختار فایل مسابقات معتبر نیست.');
+      }
+      return List<dynamic>.from(decoded['results'] as List);
+    }
+
+    final values = await Future.wait([loadDay(today), loadDay(tomorrow)]);
+    return {'today': values[0], 'tomorrow': values[1]};
   }
 
   @override
@@ -135,40 +170,92 @@ class _MatchesPageState extends State<MatchesPage>
     super.dispose();
   }
 
-  Widget _emptyState(String title, String description) {
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(24),
-        child: Container(
-          width: double.infinity,
-          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 30),
-          decoration: BoxDecoration(
-            color: panel,
-            borderRadius: BorderRadius.circular(22),
-            border: Border.all(color: Colors.white10),
-          ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
+  String _kickoffTime(dynamic fixture) {
+    final raw = fixture['fixture']?['date']?.toString();
+    if (raw == null) return '--:--';
+    try {
+      final time = DateTime.parse(raw).toUtc().add(const Duration(hours: 3, minutes: 30));
+      return '${time.hour.toString().padLeft(2, '0')}:${time.minute.toString().padLeft(2, '0')}';
+    } catch (_) {
+      return '--:--';
+    }
+  }
+
+  String _scoreOrStatus(dynamic fixture) {
+    final status = fixture['fixture']?['status']?['short']?.toString() ?? '';
+    final home = fixture['goals']?['home'];
+    final away = fixture['goals']?['away'];
+    const finished = {'FT', 'AET', 'PEN'};
+    const live = {'1H', 'HT', '2H', 'ET', 'BT', 'P', 'LIVE'};
+    if (finished.contains(status) || live.contains(status)) {
+      return '${home ?? 0} - ${away ?? 0}';
+    }
+    if (status == 'PST') return 'تعویق';
+    if (status == 'CANC') return 'لغو';
+    if (status == 'ABD') return 'متوقف';
+    return _kickoffTime(fixture);
+  }
+
+  Widget _matchCard(dynamic item) {
+    final league = item['league']?['name']?.toString() ?? 'لیگ نامشخص';
+    final home = item['teams']?['home']?['name']?.toString() ?? 'تیم میزبان';
+    final away = item['teams']?['away']?['name']?.toString() ?? 'تیم مهمان';
+    final status = item['fixture']?['status']?['short']?.toString() ?? '';
+    final isPlayed = {'FT', 'AET', 'PEN', '1H', 'HT', '2H', 'ET', 'BT', 'P', 'LIVE'}.contains(status);
+
+    return Container(
+      margin: const EdgeInsets.only(bottom: 11),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: panel,
+        borderRadius: BorderRadius.circular(17),
+        border: Border.all(color: Colors.white10),
+      ),
+      child: Column(
+        children: [
+          Row(
             children: [
-              const Icon(Icons.sports_soccer, size: 48, color: gold),
-              const SizedBox(height: 14),
-              Text(
-                title,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  fontSize: 17,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              const SizedBox(height: 8),
-              Text(
-                description,
-                textAlign: TextAlign.center,
-                style: const TextStyle(color: muted, height: 1.7),
-              ),
+              const Icon(Icons.emoji_events_outlined, color: gold, size: 16),
+              const SizedBox(width: 7),
+              Expanded(child: Text(league, style: const TextStyle(color: muted, fontSize: 12))),
+              Text(isPlayed ? _scoreOrStatus(item) : _kickoffTime(item),
+                  style: const TextStyle(color: gold, fontWeight: FontWeight.bold)),
             ],
           ),
-        ),
+          const Divider(color: Colors.white12, height: 22),
+          Row(
+            children: [
+              Expanded(child: Text(home, textAlign: TextAlign.center,
+                  style: const TextStyle(fontWeight: FontWeight.bold))),
+              const Padding(
+                padding: EdgeInsets.symmetric(horizontal: 10),
+                child: Text('VS', style: TextStyle(color: muted, fontWeight: FontWeight.w900)),
+              ),
+              Expanded(child: Text(away, textAlign: TextAlign.center,
+                  style: const TextStyle(fontWeight: FontWeight.bold))),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _matchList(List<dynamic> fixtures) {
+    if (fixtures.isEmpty) {
+      return _emptyState(
+        'مسابقه‌ای برای این روز پیدا نشد',
+        'ممکن است در این روز مسابقه‌ای برگزار نشود یا دریافت اطلاعات هنوز انجام نشده باشد.',
+      );
+    }
+    return RefreshIndicator(
+      onRefresh: () async {
+        setState(() => _fixturesFuture = _loadFixtures());
+        await _fixturesFuture;
+      },
+      child: ListView.builder(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 20),
+        itemCount: fixtures.length,
+        itemBuilder: (context, index) => _matchCard(fixtures[index]),
       ),
     );
   }
@@ -183,16 +270,11 @@ class _MatchesPageState extends State<MatchesPage>
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Text(
-                'برنامه بازی‌ها',
-                style: TextStyle(fontSize: 23, fontWeight: FontWeight.w900),
-              ),
+              const Text('برنامه بازی‌ها',
+                  style: TextStyle(fontSize: 23, fontWeight: FontWeight.w900)),
               const SizedBox(height: 14),
               Container(
-                decoration: BoxDecoration(
-                  color: panel,
-                  borderRadius: BorderRadius.circular(14),
-                ),
+                decoration: BoxDecoration(color: panel, borderRadius: BorderRadius.circular(14)),
                 child: TabBar(
                   controller: _tabController,
                   indicator: BoxDecoration(
@@ -213,22 +295,28 @@ class _MatchesPageState extends State<MatchesPage>
           ),
         ),
         Expanded(
-          child: TabBarView(
-            controller: _tabController,
-            children: [
-              _emptyState(
-                'بازی‌های امروز هنوز بارگذاری نشده‌اند',
-                'پس از اتصال منبع معتبر مسابقات، نام تیم‌ها، لوگوها، نام لیگ و ساعت بازی‌ها به وقت تهران در این قسمت نمایش داده می‌شوند.',
-              ),
-              _emptyState(
-                'برنامه فردا در دسترس نیست',
-                'با اتصال منبع داده فوتبال، مسابقات فردا به‌صورت خودکار در این قسمت قرار می‌گیرند.',
-              ),
-              _emptyState(
-                'هنوز مسابقه‌ای برای نمایش نداریم',
-                'در این قسمت برنامه مسابقات امروز و روزهای آینده از لیگ‌های انتخابی فوتبال پلاس نمایش داده خواهد شد.',
-              ),
-            ],
+          child: FutureBuilder<Map<String, List<dynamic>>>(
+            future: _fixturesFuture,
+            builder: (context, snapshot) {
+              if (snapshot.connectionState == ConnectionState.waiting) {
+                return const Center(child: CircularProgressIndicator(color: gold));
+              }
+              if (snapshot.hasError) {
+                return _emptyState(
+                  'دریافت مسابقات ناموفق بود',
+                  'اتصال اینترنت را بررسی کن و دوباره صفحه را بازخوانی کن. جزئیات: ${snapshot.error}',
+                );
+              }
+              final data = snapshot.data!;
+              return TabBarView(
+                controller: _tabController,
+                children: [
+                  _matchList(data['today'] ?? []),
+                  _matchList(data['tomorrow'] ?? []),
+                  _matchList([...(data['today'] ?? []), ...(data['tomorrow'] ?? [])]),
+                ],
+              );
+            },
           ),
         ),
       ],
