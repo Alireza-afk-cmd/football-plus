@@ -1,4 +1,3 @@
-
 name: Build Football Plus
 
 on:
@@ -33,6 +32,9 @@ jobs:
           fi
 
           flutter create --platforms=android,web --project-name football_plus .
+
+      - name: Add HTTP package
+        run: flutter pub add http
 
       - name: Install dependencies
         run: flutter pub get
