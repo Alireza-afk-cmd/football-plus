@@ -196,10 +196,118 @@ class _MatchesPageState extends State<MatchesPage>
     return _kickoffTime(fixture);
   }
 
+  // نام‌های رایج تیم‌ها و لیگ‌ها به فارسی نمایش داده می‌شوند.
+  String _persianTeamName(String name) {
+    const names = <String, String>{
+      'real madrid': 'رئال مادرید',
+      'barcelona': 'بارسلونا',
+      'atletico madrid': 'اتلتیکو مادرید',
+      'manchester city': 'منچسترسیتی',
+      'manchester united': 'منچستریونایتد',
+      'liverpool': 'لیورپول',
+      'arsenal': 'آرسنال',
+      'chelsea': 'چلسی',
+      'tottenham': 'تاتنهام',
+      'tottenham hotspur': 'تاتنهام',
+      'newcastle': 'نیوکاسل',
+      'newcastle united': 'نیوکاسل',
+      'paris saint germain': 'پاری‌سن‌ژرمن',
+      'paris saint-germain': 'پاری‌سن‌ژرمن',
+      'bayern munich': 'بایرن مونیخ',
+      'borussia dortmund': 'بوروسیا دورتموند',
+      'bayer leverkusen': 'بایر لورکوزن',
+      'inter': 'اینتر',
+      'inter milan': 'اینتر',
+      'ac milan': 'آث میلان',
+      'juventus': 'یوونتوس',
+      'napoli': 'ناپولی',
+      'roma': 'رم',
+      'lazio': 'لاتزیو',
+      'arsenal': 'آرسنال',
+      'ajax': 'آژاکس',
+      'benfica': 'بنفیکا',
+      'porto': 'پورتو',
+      'sporting cp': 'اسپورتینگ',
+      'celtic': 'سلتیک',
+      'rangers': 'رنجرز',
+      'persepolis': 'پرسپولیس',
+      'esteghlal': 'استقلال',
+      'sepahan': 'سپاهان',
+      'tractor': 'تراکتور',
+      'teraktor': 'تراکتور',
+      'foolad': 'فولاد',
+      'zob ahan': 'ذوب‌آهن',
+      'gol gohar': 'گل‌گهر',
+      'malavan': 'ملوان',
+      'al hilal': 'الهلال',
+      'al-nassr': 'النصر',
+      'al nassr': 'النصر',
+      'al ahli': 'الاهلی',
+      'al ittihad': 'الاتحاد',
+    };
+    return names[name.trim().toLowerCase()] ?? name;
+  }
+
+  String _persianLeagueName(String name) {
+    const leagues = <String, String>{
+      'premier league': 'لیگ برتر انگلیس',
+      'la liga': 'لالیگا',
+      'serie a': 'سری آ ایتالیا',
+      'bundesliga': 'بوندسلیگا',
+      'ligue 1': 'لوشامپیونه فرانسه',
+      'uefa champions league': 'لیگ قهرمانان اروپا',
+      'afc champions league': 'لیگ قهرمانان آسیا',
+      'persian gulf pro league': 'لیگ برتر ایران',
+      'iran pro league': 'لیگ برتر ایران',
+      'fifa world cup': 'جام جهانی',
+    };
+    return leagues[name.trim().toLowerCase()] ?? name;
+  }
+
+  Widget _teamDisplay(dynamic team, String fallbackName) {
+    final rawName = team?['name']?.toString() ?? fallbackName;
+    final logoUrl = team?['logo']?.toString() ?? '';
+    return Expanded(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (logoUrl.isNotEmpty)
+            Image.network(
+              logoUrl,
+              width: 42,
+              height: 42,
+              fit: BoxFit.contain,
+              errorBuilder: (context, error, stackTrace) => const SizedBox(
+                width: 42,
+                height: 42,
+                child: Icon(Icons.shield_outlined, color: muted, size: 34),
+              ),
+            )
+          else
+            const SizedBox(
+              width: 42,
+              height: 42,
+              child: Icon(Icons.shield_outlined, color: muted, size: 34),
+            ),
+          const SizedBox(height: 7),
+          Text(
+            _persianTeamName(rawName),
+            textAlign: TextAlign.center,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(fontWeight: FontWeight.bold),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _matchCard(dynamic item) {
-    final league = item['league']?['name']?.toString() ?? 'لیگ نامشخص';
-    final home = item['teams']?['home']?['name']?.toString() ?? 'تیم میزبان';
-    final away = item['teams']?['away']?['name']?.toString() ?? 'تیم مهمان';
+    final league = _persianLeagueName(
+      item['league']?['name']?.toString() ?? 'لیگ نامشخص',
+    );
+    final homeTeam = item['teams']?['home'];
+    final awayTeam = item['teams']?['away'];
     final status = item['fixture']?['status']?['short']?.toString() ?? '';
     final isPlayed = {'FT', 'AET', 'PEN', '1H', 'HT', '2H', 'ET', 'BT', 'P', 'LIVE'}.contains(status);
 
@@ -224,15 +332,14 @@ class _MatchesPageState extends State<MatchesPage>
           ),
           const Divider(color: Colors.white12, height: 22),
           Row(
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Expanded(child: Text(home, textAlign: TextAlign.center,
-                  style: const TextStyle(fontWeight: FontWeight.bold))),
+              _teamDisplay(homeTeam, 'تیم میزبان'),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 10),
                 child: Text('VS', style: TextStyle(color: muted, fontWeight: FontWeight.w900)),
               ),
-              Expanded(child: Text(away, textAlign: TextAlign.center,
-                  style: const TextStyle(fontWeight: FontWeight.bold))),
+              _teamDisplay(awayTeam, 'تیم مهمان'),
             ],
           ),
         ],
