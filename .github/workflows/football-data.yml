@@ -1,4 +1,3 @@
-
 name: Football Plus - Automatic Fixtures
 
 on:
@@ -26,7 +25,7 @@ jobs:
         with:
           python-version: "3.10"
 
-      - name: Download today's and tomorrow's fixtures
+      - name: Download recent results and upcoming fixtures
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: |
@@ -46,7 +45,8 @@ jobs:
           tehran = ZoneInfo("Asia/Tehran")
           today = datetime.now(tehran).date()
 
-          for offset in (0, 1):
+          # Seven previous days, today, and tomorrow.
+          for offset in range(-7, 2):
               match_date = today + timedelta(days=offset)
 
               params = urllib.parse.urlencode({
@@ -96,7 +96,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/fixtures/
           if ! git diff --cached --quiet; then
-            git commit -m "Update football fixtures"
+            git commit -m "Update football fixtures and results"
             git push
           else
             echo "No changes to save"
