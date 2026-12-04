@@ -223,7 +223,6 @@ class _MatchesPageState extends State<MatchesPage>
       'napoli': 'ناپولی',
       'roma': 'رم',
       'lazio': 'لاتزیو',
-      'arsenal': 'آرسنال',
       'ajax': 'آژاکس',
       'benfica': 'بنفیکا',
       'porto': 'پورتو',
