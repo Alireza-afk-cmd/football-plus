@@ -1,0 +1,103 @@
+
+name: Football Plus - Automatic Fixtures
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: football-data
+  cancel-in-progress: false
+
+jobs:
+  update-fixtures:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Download today's and tomorrow's fixtures
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.parse
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          from pathlib import Path
+
+          key = os.environ.get("API_FOOTBALL_KEY")
+          if not key:
+              raise SystemExit("Missing GitHub secret: API_FOOTBALL_KEY")
+
+          tehran = ZoneInfo("Asia/Tehran")
+          today = datetime.now(tehran).date()
+
+          for offset in (0, 1):
+              match_date = today + timedelta(days=offset)
+
+              params = urllib.parse.urlencode({
+                  "date": match_date.isoformat(),
+                  "timezone": "Asia/Tehran"
+              })
+
+              url = (
+                  "https://v3.football.api-sports.io/fixtures?"
+                  + params
+              )
+
+              request = urllib.request.Request(
+                  url,
+                  headers={"x-apisports-key": key}
+              )
+
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  data = json.loads(response.read().decode("utf-8"))
+
+              if data.get("errors"):
+                  raise SystemExit(
+                      "API error: " + json.dumps(data["errors"])
+                  )
+
+              output = {
+                  "date": match_date.isoformat(),
+                  "timezone": "Asia/Tehran",
+                  "fetched_at": datetime.now(tehran).isoformat(),
+                  "results": data.get("response", [])
+              }
+
+              path = Path("data/fixtures") / f"{match_date.isoformat()}.json"
+              path.parent.mkdir(parents=True, exist_ok=True)
+              path.write_text(
+                  json.dumps(output, ensure_ascii=False, indent=2),
+                  encoding="utf-8"
+              )
+
+              print(f"Saved {len(output['results'])} fixtures for {match_date}")
+
+          PY
+
+      - name: Save updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/fixtures/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update football fixtures"
+            git push
+          else
+            echo "No changes to save"
+          fi
