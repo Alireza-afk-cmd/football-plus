@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "Asia/Tehran",
-  "fetched_at": "2026-12-04T19:23:15.302102+03:30",
+  "fetched_at": "2026-12-04T22:22:16.444385+03:30",
   "results": [
     {
       "fixture": {
@@ -22056,7 +22056,7 @@
     {
       "fixture": {
         "id": 1570479,
-        "referee": null,
+        "referee": "Ricardo De Burgos Bengoetxea",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T16:30:00+03:30",
         "timestamp": 1796475600,
@@ -30465,9 +30465,9 @@
           "second": null
         },
         "venue": {
-          "id": null,
-          "name": "Airtel Stadium",
-          "city": "Singida"
+          "id": 7773,
+          "name": "Sokoine Stadium",
+          "city": "Mbeya"
         },
         "status": {
           "long": "Not Started",
@@ -55726,7 +55726,7 @@
     {
       "fixture": {
         "id": 1570480,
-        "referee": null,
+        "referee": "Jesus Gil Manzano",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T18:45:00+03:30",
         "timestamp": 1796483700,
@@ -62736,8 +62736,8 @@
         },
         "venue": {
           "id": null,
-          "name": null,
-          "city": null
+          "name": "Stade de Linguere",
+          "city": "St Louis"
         },
         "status": {
           "long": "Not Started",
@@ -67556,7 +67556,7 @@
     {
       "fixture": {
         "id": 1570482,
-        "referee": null,
+        "referee": "Jose Luis Munuera Montero",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T21:00:00+03:30",
         "timestamp": 1796491800,
@@ -71476,7 +71476,7 @@
     {
       "fixture": {
         "id": 1639843,
-        "referee": null,
+        "referee": "Jennifer Mishel.Canchingre Preciado",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T22:30:00+03:30",
         "timestamp": 1796497200,
@@ -72326,7 +72326,7 @@
         },
         "venue": {
           "id": null,
-          "name": null,
+          "name": "Estadio Hipolito Lazarte",
           "city": "Cochabamba"
         },
         "status": {
@@ -73156,7 +73156,7 @@
     {
       "fixture": {
         "id": 1570476,
-        "referee": null,
+        "referee": "Carlos Del Cerro Grande",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T23:30:00+03:30",
         "timestamp": 1796500800,
