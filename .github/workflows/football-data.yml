@@ -21,71 +21,197 @@ jobs:
         with:
           python-version: "3.10"
 
-      - name: Fetch today's and tomorrow's fixtures
+      - name: Fetch fixtures from football-data.org
         env:
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
         run: |
           python - <<'PY'
           import os
           import json
           import urllib.request
+          import urllib.error
           import urllib.parse
-          from datetime import datetime, timedelta
+          from datetime import datetime, timedelta, timezone
           from zoneinfo import ZoneInfo
           from pathlib import Path
 
-          key = os.environ.get("API_FOOTBALL_KEY")
-          if not key:
-              raise SystemExit("Missing GitHub secret: API_FOOTBALL_KEY")
+          token = os.environ.get("FOOTBALL_DATA_TOKEN")
+          if not token:
+              raise SystemExit("Missing GitHub secret: FOOTBALL_DATA_TOKEN")
 
           tehran = ZoneInfo("Asia/Tehran")
-          today = datetime.now(tehran).date()
+          now = datetime.now(tehran)
+          today = now.date()
+          first_day = today - timedelta(days=7)
+          last_day = today + timedelta(days=1)
 
-          # The free API plan supports the current date and nearby dates.
-          # Fetch today and tomorrow only.
-          for offset in (0, 1):
-              match_date = today + timedelta(days=offset)
+          # football-data.org returns matches in UTC. Query a wider UTC date
+          # range, then assign each match to its Tehran calendar date.
+          query_from = first_day - timedelta(days=1)
+          query_to = last_day
 
-              params = urllib.parse.urlencode({
-                  "date": match_date.isoformat(),
-                  "timezone": "Asia/Tehran"
-              })
+          params = urllib.parse.urlencode({
+              "dateFrom": query_from.isoformat(),
+              "dateTo": query_to.isoformat()
+          })
+          url = "https://api.football-data.org/v4/matches?" + params
+          request = urllib.request.Request(
+              url,
+              headers={"X-Auth-Token": token, "User-Agent": "FootballPlus/1.0"}
+          )
 
-              url = (
-                  "https://v3.football.api-sports.io/fixtures?"
-                  + params
-              )
-
-              request = urllib.request.Request(
-                  url,
-                  headers={"x-apisports-key": key}
-              )
-
-              with urllib.request.urlopen(request, timeout=30) as response:
+          try:
+              with urllib.request.urlopen(request, timeout=45) as response:
                   data = json.loads(response.read().decode("utf-8"))
+          except urllib.error.HTTPError as error:
+              details = error.read().decode("utf-8", errors="replace")
+              raise SystemExit(
+                  f"football-data.org HTTP {error.code}: {details[:1000]}"
+              )
+          except Exception as error:
+              raise SystemExit(f"Could not fetch football data: {error}")
 
-              if data.get("errors"):
-                  raise SystemExit(
-                      "API error: " + json.dumps(data["errors"])
-                  )
+          if not isinstance(data.get("matches"), list):
+              raise SystemExit(
+                  "Unexpected API response: the 'matches' list was not found."
+              )
 
-              output = {
-                  "date": match_date.isoformat(),
-                  "timezone": "Asia/Tehran",
-                  "fetched_at": datetime.now(tehran).isoformat(),
-                  "results": data.get("response", [])
+          # Competitions selected for Football Plus.
+          # Iran Pro League and AFC Champions League are not included here
+          # because they are not currently provided by this data source.
+          allowed_competitions = {
+              "PL",   # Premier League
+              "PD",   # La Liga
+              "SA",   # Serie A
+              "BL1",  # Bundesliga
+              "FL1",  # Ligue 1
+              "CL",   # UEFA Champions League
+              "WC",   # FIFA World Cup
+          }
+
+          status_map = {
+              "SCHEDULED": "NS",
+              "TIMED": "NS",
+              "IN_PLAY": "1H",
+              "PAUSED": "HT",
+              "FINISHED": "FT",
+              "POSTPONED": "PST",
+              "SUSPENDED": "SUSP",
+              "CANCELLED": "CANC",
+              "AWARDED": "AWD",
+              "ET": "ET",
+              "PEN": "PEN",
+          }
+
+          grouped = {
+              (first_day + timedelta(days=i)).isoformat(): []
+              for i in range((last_day - first_day).days + 1)
+          }
+
+          for match in data["matches"]:
+              competition = match.get("competition") or {}
+              code = competition.get("code")
+              if code not in allowed_competitions:
+                  continue
+
+              utc_text = match.get("utcDate")
+              if not utc_text:
+                  continue
+
+              kickoff = datetime.fromisoformat(utc_text.replace("Z", "+00:00"))
+              local_kickoff = kickoff.astimezone(tehran)
+              local_date = local_kickoff.date().isoformat()
+
+              if local_date not in grouped:
+                  continue
+
+              home = match.get("homeTeam") or {}
+              away = match.get("awayTeam") or {}
+              score = match.get("score") or {}
+              full_time = score.get("fullTime") or {}
+              half_time = score.get("halfTime") or {}
+              status = match.get("status", "SCHEDULED")
+              short_status = status_map.get(status, status[:3])
+
+              # Keep a familiar fixture/league/teams/goals structure so the
+              # existing Football Plus match cards can be adapted with minimal
+              # changes if they use the former API-Football field names.
+              normalized = {
+                  "fixture": {
+                      "id": match.get("id"),
+                      "date": local_kickoff.isoformat(),
+                      "timestamp": int(kickoff.timestamp()),
+                      "timezone": "Asia/Tehran",
+                      "venue": {"name": match.get("venue"), "city": None},
+                      "status": {
+                          "long": status,
+                          "short": short_status,
+                          "elapsed": match.get("minute")
+                      }
+                  },
+                  "league": {
+                      "id": competition.get("id"),
+                      "name": competition.get("name"),
+                      "country": (match.get("area") or {}).get("name"),
+                      "logo": competition.get("emblem"),
+                      "flag": (match.get("area") or {}).get("flag"),
+                      "season": (match.get("season") or {}).get("startDate", "")[:4],
+                      "round": match.get("matchday")
+                  },
+                  "teams": {
+                      "home": {
+                          "id": home.get("id"),
+                          "name": home.get("name"),
+                          "logo": home.get("crest"),
+                          "winner": score.get("winner") == "HOME_TEAM"
+                      },
+                      "away": {
+                          "id": away.get("id"),
+                          "name": away.get("name"),
+                          "logo": away.get("crest"),
+                          "winner": score.get("winner") == "AWAY_TEAM"
+                      }
+                  },
+                  "goals": {
+                      "home": full_time.get("home"),
+                      "away": full_time.get("away")
+                  },
+                  "score": {
+                      "halftime": {
+                          "home": half_time.get("home"),
+                          "away": half_time.get("away")
+                      },
+                      "fulltime": {
+                          "home": full_time.get("home"),
+                          "away": full_time.get("away")
+                      },
+                      "winner": score.get("winner")
+                  },
+                  "source": "football-data.org"
               }
 
-              path = Path("data/fixtures") / f"{match_date.isoformat()}.json"
-              path.parent.mkdir(parents=True, exist_ok=True)
+              grouped[local_date].append(normalized)
+
+          output_dir = Path("data/fixtures")
+          output_dir.mkdir(parents=True, exist_ok=True)
+
+          for date_text, matches in grouped.items():
+              matches.sort(key=lambda item: item["fixture"]["timestamp"])
+              output = {
+                  "date": date_text,
+                  "timezone": "Asia/Tehran",
+                  "provider": "football-data.org",
+                  "fetched_at": now.isoformat(),
+                  "results": matches
+              }
+              path = output_dir / f"{date_text}.json"
               path.write_text(
                   json.dumps(output, ensure_ascii=False, indent=2),
                   encoding="utf-8"
               )
+              print(f"Saved {len(matches)} selected matches for {date_text}")
 
-              print(
-                  f"Saved {len(output['results'])} fixtures for {match_date}"
-              )
+          print("Fixture update completed.")
           PY
 
       - name: Commit updated fixture files
