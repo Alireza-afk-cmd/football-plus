@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "Asia/Tehran",
-  "fetched_at": "2026-12-05T04:26:39.741052+03:30",
+  "fetched_at": "2026-12-05T07:20:29.207844+03:30",
   "results": [
     {
       "fixture": {
@@ -786,14 +786,14 @@
         },
         "venue": {
           "id": null,
-          "name": null,
-          "city": null
+          "name": "Arena Barueri",
+          "city": "Barueri"
         },
         "status": {
-          "long": "Second Half",
-          "short": "2H",
-          "elapsed": 90,
-          "extra": 5
+          "long": "Match Finished",
+          "short": "PEN",
+          "elapsed": 120,
+          "extra": null
         }
       },
       "league": {
@@ -811,13 +811,13 @@
           "id": 12968,
           "name": "Palmeiras U20",
           "logo": "https://media.api-sports.io/football/teams/12968.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 12952,
           "name": "Atlético Mineiro U20",
           "logo": "https://media.api-sports.io/football/teams/12952.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
@@ -830,16 +830,16 @@
           "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "extratime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "penalty": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 5
         }
       }
     },
@@ -922,7 +922,7 @@
         "timestamp": 1796428800,
         "periods": {
           "first": 1796428800,
-          "second": null
+          "second": 1796432400
         },
         "venue": {
           "id": null,
@@ -930,10 +930,10 @@
           "city": null
         },
         "status": {
-          "long": "Halftime",
-          "short": "HT",
-          "elapsed": 45,
-          "extra": 1
+          "long": "Match Finished",
+          "short": "PEN",
+          "elapsed": 120,
+          "extra": null
         }
       },
       "league": {
@@ -951,18 +951,18 @@
           "id": 24658,
           "name": "Carolina Ascent W",
           "logo": "https://media.api-sports.io/football/teams/24658.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 24664,
           "name": "Lexington W",
           "logo": "https://media.api-sports.io/football/teams/24664.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
       "score": {
         "halftime": {
@@ -970,16 +970,16 @@
           "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "extratime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "penalty": {
-          "home": null,
-          "away": null
+          "home": 6,
+          "away": 7
         }
       }
     },
@@ -1196,7 +1196,7 @@
     {
       "fixture": {
         "id": 1651629,
-        "referee": null,
+        "referee": "Jordi Espinoza",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T05:00:00+03:30",
         "timestamp": 1796434200,
@@ -1210,9 +1210,9 @@
           "city": "Lima"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
           "extra": null
         }
       },
@@ -1231,27 +1231,27 @@
           "id": 2540,
           "name": "Universitario",
           "logo": "https://media.api-sports.io/football/teams/2540.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 2555,
           "name": "Sport Huancayo",
           "logo": "https://media.api-sports.io/football/teams/2555.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1266,7 +1266,7 @@
     {
       "fixture": {
         "id": 1556173,
-        "referee": null,
+        "referee": "Futoshi Nakamura",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T07:30:00+03:30",
         "timestamp": 1796443200,
@@ -1686,7 +1686,7 @@
     {
       "fixture": {
         "id": 1556178,
-        "referee": null,
+        "referee": "Takafumi Mikuriya",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T08:30:00+03:30",
         "timestamp": 1796446800,
@@ -1756,7 +1756,7 @@
     {
       "fixture": {
         "id": 1556179,
-        "referee": null,
+        "referee": "Hayato Shimizu",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T08:30:00+03:30",
         "timestamp": 1796446800,
@@ -2456,7 +2456,7 @@
     {
       "fixture": {
         "id": 1556172,
-        "referee": null,
+        "referee": "Koji Takasaki",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T09:30:00+03:30",
         "timestamp": 1796450400,
@@ -6796,7 +6796,7 @@
     {
       "fixture": {
         "id": 1601946,
-        "referee": null,
+        "referee": "E. Bayramov",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T14:00:00+03:30",
         "timestamp": 1796466600,
@@ -7355,76 +7355,6 @@
     },
     {
       "fixture": {
-        "id": 1629157,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-05T14:00:00+03:30",
-        "timestamp": 1796466600,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 276,
-        "name": "FKF Premier League",
-        "country": "Kenya",
-        "logo": "https://media.api-sports.io/football/leagues/276.png",
-        "flag": "https://media.api-sports.io/flags/ke.svg",
-        "season": 2026,
-        "round": "Regular Season - 11",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 22231,
-          "name": "Nairobi United",
-          "logo": "https://media.api-sports.io/football/teams/22231.png",
-          "winner": null
-        },
-        "away": {
-          "id": 2474,
-          "name": "Ulinzi Stars",
-          "logo": "https://media.api-sports.io/football/teams/2474.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1640895,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -7607,76 +7537,6 @@
           "id": 9684,
           "name": "Roda",
           "logo": "https://media.api-sports.io/football/teams/9684.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1561752,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-05T14:30:00+03:30",
-        "timestamp": 1796468400,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 109,
-        "name": "II Liga - East",
-        "country": "Poland",
-        "logo": "https://media.api-sports.io/football/leagues/109.png",
-        "flag": "https://media.api-sports.io/flags/pl.svg",
-        "season": 2026,
-        "round": "Regular Season - 19",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 6944,
-          "name": "Legia Warszawa II",
-          "logo": "https://media.api-sports.io/football/teams/6944.png",
-          "winner": null
-        },
-        "away": {
-          "id": 6964,
-          "name": "Znicz Pruszków",
-          "logo": "https://media.api-sports.io/football/teams/6964.png",
           "winner": null
         }
       },
@@ -10085,76 +9945,6 @@
     },
     {
       "fixture": {
-        "id": 1561754,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-05T15:00:00+03:30",
-        "timestamp": 1796470200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 109,
-        "name": "II Liga - East",
-        "country": "Poland",
-        "logo": "https://media.api-sports.io/football/leagues/109.png",
-        "flag": "https://media.api-sports.io/flags/pl.svg",
-        "season": 2026,
-        "round": "Regular Season - 19",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 12900,
-          "name": "Śląsk Wrocław II",
-          "logo": "https://media.api-sports.io/football/teams/12900.png",
-          "winner": null
-        },
-        "away": {
-          "id": 6951,
-          "name": "Resovia Rzeszów",
-          "logo": "https://media.api-sports.io/football/teams/6951.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1561758,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -11387,76 +11177,6 @@
           "id": 3742,
           "name": "Arsenal Tivat",
           "logo": "https://media.api-sports.io/football/teams/3742.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1561755,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-05T15:30:00+03:30",
-        "timestamp": 1796472000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": 8242,
-          "name": "Stadion Miejski Skolwin",
-          "city": "Szczecin"
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 109,
-        "name": "II Liga - East",
-        "country": "Poland",
-        "logo": "https://media.api-sports.io/football/leagues/109.png",
-        "flag": "https://media.api-sports.io/flags/pl.svg",
-        "season": 2026,
-        "round": "Regular Season - 19",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 12902,
-          "name": "Świt Skolwin",
-          "logo": "https://media.api-sports.io/football/teams/12902.png",
-          "winner": null
-        },
-        "away": {
-          "id": 6942,
-          "name": "Hutnik Kraków",
-          "logo": "https://media.api-sports.io/football/teams/6942.png",
           "winner": null
         }
       },
@@ -38155,146 +37875,6 @@
     },
     {
       "fixture": {
-        "id": 1634142,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-05T17:30:00+03:30",
-        "timestamp": 1796479200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 412,
-        "name": "Premier League",
-        "country": "Botswana",
-        "logo": "https://media.api-sports.io/football/leagues/412.png",
-        "flag": "https://media.api-sports.io/flags/bw.svg",
-        "season": 2026,
-        "round": "Regular Season - 13",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 5420,
-          "name": "Extension Gunners",
-          "logo": "https://media.api-sports.io/football/teams/5420.png",
-          "winner": null
-        },
-        "away": {
-          "id": 5421,
-          "name": "Gaborone United",
-          "logo": "https://media.api-sports.io/football/teams/5421.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1634143,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-05T17:30:00+03:30",
-        "timestamp": 1796479200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 412,
-        "name": "Premier League",
-        "country": "Botswana",
-        "logo": "https://media.api-sports.io/football/leagues/412.png",
-        "flag": "https://media.api-sports.io/flags/bw.svg",
-        "season": 2026,
-        "round": "Regular Season - 13",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 5422,
-          "name": "Galaxy",
-          "logo": "https://media.api-sports.io/football/teams/5422.png",
-          "winner": null
-        },
-        "away": {
-          "id": 5597,
-          "name": "TAFIC",
-          "logo": "https://media.api-sports.io/football/teams/5597.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1634144,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -38407,6 +37987,76 @@
           "id": 5419,
           "name": "Centre Chiefs",
           "logo": "https://media.api-sports.io/football/teams/5419.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1634146,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-05T17:30:00+03:30",
+        "timestamp": 1796479200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 412,
+        "name": "Premier League",
+        "country": "Botswana",
+        "logo": "https://media.api-sports.io/football/leagues/412.png",
+        "flag": "https://media.api-sports.io/flags/bw.svg",
+        "season": 2026,
+        "round": "Regular Season - 13",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5427,
+          "name": "Prisons XI",
+          "logo": "https://media.api-sports.io/football/teams/5427.png",
+          "winner": null
+        },
+        "away": {
+          "id": 28296,
+          "name": "Tonota",
+          "logo": "https://media.api-sports.io/football/teams/28296.png",
           "winner": null
         }
       },
@@ -38786,7 +38436,7 @@
     {
       "fixture": {
         "id": 1648824,
-        "referee": null,
+        "referee": "M. De Gabriele",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T17:30:00+03:30",
         "timestamp": 1796479200,
@@ -39416,7 +39066,7 @@
     {
       "fixture": {
         "id": 1558293,
-        "referee": null,
+        "referee": "A. Nestorowicz",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T18:00:00+03:30",
         "timestamp": 1796481000,
@@ -39486,7 +39136,7 @@
     {
       "fixture": {
         "id": 1558294,
-        "referee": null,
+        "referee": "P. Pazdecki",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T18:00:00+03:30",
         "timestamp": 1796481000,
@@ -39556,7 +39206,7 @@
     {
       "fixture": {
         "id": 1558299,
-        "referee": null,
+        "referee": "P. Pskit",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T18:00:00+03:30",
         "timestamp": 1796481000,
@@ -42216,7 +41866,7 @@
     {
       "fixture": {
         "id": 1553927,
-        "referee": null,
+        "referee": "P. Ilic",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T18:30:00+03:30",
         "timestamp": 1796482800,
@@ -56706,7 +56356,7 @@
     {
       "fixture": {
         "id": 1570858,
-        "referee": null,
+        "referee": "G. Altuna Paguey",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T19:00:00+03:30",
         "timestamp": 1796484600,
@@ -56776,7 +56426,7 @@
     {
       "fixture": {
         "id": 1571242,
-        "referee": null,
+        "referee": "M. Ibanez",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T19:00:00+03:30",
         "timestamp": 1796484600,
@@ -66575,7 +66225,7 @@
     },
     {
       "fixture": {
-        "id": 1634146,
+        "id": 1634142,
         "referee": null,
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T20:30:00+03:30",
@@ -66608,15 +66258,85 @@
       },
       "teams": {
         "home": {
-          "id": 5427,
-          "name": "Prisons XI",
-          "logo": "https://media.api-sports.io/football/teams/5427.png",
+          "id": 5420,
+          "name": "Extension Gunners",
+          "logo": "https://media.api-sports.io/football/teams/5420.png",
           "winner": null
         },
         "away": {
-          "id": 28296,
-          "name": "Tonota",
-          "logo": "https://media.api-sports.io/football/teams/28296.png",
+          "id": 5421,
+          "name": "Gaborone United",
+          "logo": "https://media.api-sports.io/football/teams/5421.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1634143,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-05T20:30:00+03:30",
+        "timestamp": 1796490000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 412,
+        "name": "Premier League",
+        "country": "Botswana",
+        "logo": "https://media.api-sports.io/football/leagues/412.png",
+        "flag": "https://media.api-sports.io/flags/bw.svg",
+        "season": 2026,
+        "round": "Regular Season - 13",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5422,
+          "name": "Galaxy",
+          "logo": "https://media.api-sports.io/football/teams/5422.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5597,
+          "name": "TAFIC",
+          "logo": "https://media.api-sports.io/football/teams/5597.png",
           "winner": null
         }
       },
@@ -66646,7 +66366,7 @@
     {
       "fixture": {
         "id": 1638247,
-        "referee": null,
+        "referee": "Shamirah Nabadda",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T20:30:00+03:30",
         "timestamp": 1796490000,
@@ -66716,7 +66436,7 @@
     {
       "fixture": {
         "id": 1638248,
-        "referee": null,
+        "referee": "Iuliana Elena Demetrescu",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T20:30:00+03:30",
         "timestamp": 1796490000,
@@ -66786,7 +66506,7 @@
     {
       "fixture": {
         "id": 1638249,
-        "referee": null,
+        "referee": "Katja Koroleva",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T20:30:00+03:30",
         "timestamp": 1796490000,
@@ -68256,7 +67976,7 @@
     {
       "fixture": {
         "id": 1570860,
-        "referee": null,
+        "referee": "I. Irurtzun",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T21:15:00+03:30",
         "timestamp": 1796492700,
@@ -68326,7 +68046,7 @@
     {
       "fixture": {
         "id": 1571241,
-        "referee": null,
+        "referee": "P. Monterrubio Torres",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T21:15:00+03:30",
         "timestamp": 1796492700,
@@ -73366,7 +73086,7 @@
     {
       "fixture": {
         "id": 1571238,
-        "referee": null,
+        "referee": "J. A. Palomares Gutierrez",
         "timezone": "Asia/Tehran",
         "date": "2026-12-05T23:30:00+03:30",
         "timestamp": 1796500800,

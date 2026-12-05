@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "Asia/Tehran",
-  "fetched_at": "2026-12-05T04:26:40.043980+03:30",
+  "fetched_at": "2026-12-05T07:20:29.547787+03:30",
   "results": [
     {
       "fixture": {
@@ -5126,8 +5126,8 @@
         },
         "venue": {
           "id": null,
-          "name": null,
-          "city": null
+          "name": "Generali Arena",
+          "city": "Vienna"
         },
         "status": {
           "long": "Not Started",
@@ -5266,8 +5266,8 @@
         },
         "venue": {
           "id": 0,
-          "name": null,
-          "city": null
+          "name": "Stadion Surkhon",
+          "city": "Termez"
         },
         "status": {
           "long": "Not Started",
@@ -7505,9 +7505,9 @@
           "second": null
         },
         "venue": {
-          "id": null,
-          "name": null,
-          "city": null
+          "id": 2618,
+          "name": "Estadi Nacional",
+          "city": "Andorra la Vella"
         },
         "status": {
           "long": "Not Started",
@@ -7887,76 +7887,6 @@
           "id": 15985,
           "name": "AmaZulu U23",
           "logo": "https://media.api-sports.io/football/teams/15985.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1640900,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T13:30:00+03:30",
-        "timestamp": 1796551200,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 734,
-        "name": "Diski Challenge",
-        "country": "South-Africa",
-        "logo": "https://media.api-sports.io/football/leagues/734.png",
-        "flag": "https://media.api-sports.io/flags/za.svg",
-        "season": 2026,
-        "round": "Regular Season - 11",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 15995,
-          "name": "Orlando Pirates U23",
-          "logo": "https://media.api-sports.io/football/teams/15995.png",
-          "winner": null
-        },
-        "away": {
-          "id": 15993,
-          "name": "Mamelodi Sundowns U23",
-          "logo": "https://media.api-sports.io/football/teams/15993.png",
           "winner": null
         }
       },
@@ -8406,7 +8336,7 @@
     {
       "fixture": {
         "id": 1585855,
-        "referee": null,
+        "referee": "Muhammetali Metoglu",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T14:00:00+03:30",
         "timestamp": 1796553000,
@@ -8476,7 +8406,7 @@
     {
       "fixture": {
         "id": 1601948,
-        "referee": null,
+        "referee": "A. Aghayev",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T14:00:00+03:30",
         "timestamp": 1796553000,
@@ -8965,6 +8895,76 @@
     },
     {
       "fixture": {
+        "id": 1640900,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T14:00:00+03:30",
+        "timestamp": 1796553000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 734,
+        "name": "Diski Challenge",
+        "country": "South-Africa",
+        "logo": "https://media.api-sports.io/football/leagues/734.png",
+        "flag": "https://media.api-sports.io/flags/za.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 15995,
+          "name": "Orlando Pirates U23",
+          "logo": "https://media.api-sports.io/football/teams/15995.png",
+          "winner": null
+        },
+        "away": {
+          "id": 15993,
+          "name": "Mamelodi Sundowns U23",
+          "logo": "https://media.api-sports.io/football/teams/15993.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1551159,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -9176,7 +9176,7 @@
     {
       "fixture": {
         "id": 1558297,
-        "referee": null,
+        "referee": "G. Kawalko",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T14:30:00+03:30",
         "timestamp": 1796554800,
@@ -9386,7 +9386,7 @@
     {
       "fixture": {
         "id": 1570857,
-        "referee": null,
+        "referee": "A. Angelov",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T14:30:00+03:30",
         "timestamp": 1796554800,
@@ -9456,7 +9456,7 @@
     {
       "fixture": {
         "id": 1570865,
-        "referee": null,
+        "referee": "G. Amigo",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T14:30:00+03:30",
         "timestamp": 1796554800,
@@ -9466,7 +9466,7 @@
         },
         "venue": {
           "id": null,
-          "name": null,
+          "name": "Estadio de O Couto",
           "city": null
         },
         "status": {
@@ -9526,7 +9526,7 @@
     {
       "fixture": {
         "id": 1571240,
-        "referee": null,
+        "referee": "J. Vidal",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T14:30:00+03:30",
         "timestamp": 1796554800,
@@ -12885,6 +12885,76 @@
     },
     {
       "fixture": {
+        "id": 1629508,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T14:30:00+03:30",
+        "timestamp": 1796554800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 1240,
+        "name": "U19 league",
+        "country": "Turkey",
+        "logo": "https://media.api-sports.io/football/leagues/1240.png",
+        "flag": "https://media.api-sports.io/flags/tr.svg",
+        "season": 2026,
+        "round": "Regular Season - 14",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 17701,
+          "name": "Trabzonspor U19",
+          "logo": "https://media.api-sports.io/football/teams/17701.png",
+          "winner": null
+        },
+        "away": {
+          "id": 28242,
+          "name": "Corum U19",
+          "logo": "https://media.api-sports.io/football/teams/28242.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1633952,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -13866,7 +13936,7 @@
     {
       "fixture": {
         "id": 1561462,
-        "referee": null,
+        "referee": "Igor Kaplenkov",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T15:00:00+03:30",
         "timestamp": 1796556600,
@@ -14986,7 +15056,7 @@
     {
       "fixture": {
         "id": 1553931,
-        "referee": null,
+        "referee": "S. Ostracanin",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T15:30:00+03:30",
         "timestamp": 1796558400,
@@ -15266,7 +15336,7 @@
     {
       "fixture": {
         "id": 1560089,
-        "referee": null,
+        "referee": "Jakub Wulkan",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T15:30:00+03:30",
         "timestamp": 1796558400,
@@ -17715,76 +17785,6 @@
     },
     {
       "fixture": {
-        "id": 1629508,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T15:30:00+03:30",
-        "timestamp": 1796558400,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 1240,
-        "name": "U19 league",
-        "country": "Turkey",
-        "logo": "https://media.api-sports.io/football/leagues/1240.png",
-        "flag": "https://media.api-sports.io/flags/tr.svg",
-        "season": 2026,
-        "round": "Regular Season - 14",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 17701,
-          "name": "Trabzonspor U19",
-          "logo": "https://media.api-sports.io/football/teams/17701.png",
-          "winner": null
-        },
-        "away": {
-          "id": 28242,
-          "name": "Corum U19",
-          "logo": "https://media.api-sports.io/football/teams/28242.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1633312,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -18846,7 +18846,7 @@
         },
         "venue": {
           "id": 0,
-          "name": null,
+          "name": "Xorazm Stadium",
           "city": null
         },
         "status": {
@@ -20245,9 +20245,9 @@
           "second": null
         },
         "venue": {
-          "id": null,
-          "name": null,
-          "city": null
+          "id": 4397,
+          "name": "Parc des Roches",
+          "city": "Rochefort"
         },
         "status": {
           "long": "Not Started",
@@ -22447,76 +22447,6 @@
           "id": 1005,
           "name": "Antalyaspor",
           "logo": "https://media.api-sports.io/football/teams/1005.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1586663,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T16:30:00+03:30",
-        "timestamp": 1796562000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 84,
-        "name": "Regionalliga - Nord",
-        "country": "Germany",
-        "logo": "https://media.api-sports.io/football/leagues/84.png",
-        "flag": "https://media.api-sports.io/flags/de.svg",
-        "season": 2026,
-        "round": "North - 21",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 9340,
-          "name": "Hamburger SV II",
-          "logo": "https://media.api-sports.io/football/teams/9340.png",
-          "winner": null
-        },
-        "away": {
-          "id": 1649,
-          "name": "Weiche Flensburg",
-          "logo": "https://media.api-sports.io/football/teams/1649.png",
           "winner": null
         }
       },
@@ -25565,9 +25495,9 @@
           "second": null
         },
         "venue": {
-          "id": null,
-          "name": null,
-          "city": null
+          "id": 2618,
+          "name": "Estadi Nacional",
+          "city": "Andorra la Vella"
         },
         "status": {
           "long": "Not Started",
@@ -25667,6 +25597,76 @@
           "id": 2472,
           "name": "AFC Leopards",
           "logo": "https://media.api-sports.io/football/teams/2472.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1629157,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T16:30:00+03:30",
+        "timestamp": 1796562000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 276,
+        "name": "FKF Premier League",
+        "country": "Kenya",
+        "logo": "https://media.api-sports.io/football/leagues/276.png",
+        "flag": "https://media.api-sports.io/flags/ke.svg",
+        "season": 2026,
+        "round": "Regular Season - 11",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 22231,
+          "name": "Nairobi United",
+          "logo": "https://media.api-sports.io/football/teams/22231.png",
+          "winner": null
+        },
+        "away": {
+          "id": 2474,
+          "name": "Ulinzi Stars",
+          "logo": "https://media.api-sports.io/football/teams/2474.png",
           "winner": null
         }
       },
@@ -29616,7 +29616,7 @@
     {
       "fixture": {
         "id": 1558298,
-        "referee": null,
+        "referee": "P. Urban",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T17:00:00+03:30",
         "timestamp": 1796563800,
@@ -32485,76 +32485,6 @@
     },
     {
       "fixture": {
-        "id": 1625196,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T17:00:00+03:30",
-        "timestamp": 1796563800,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 434,
-        "name": "Serie D - Girone I",
-        "country": "Italy",
-        "logo": "https://media.api-sports.io/football/leagues/434.png",
-        "flag": "https://media.api-sports.io/flags/it.svg",
-        "season": 2026,
-        "round": "Group I - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 9557,
-          "name": "Licata",
-          "logo": "https://media.api-sports.io/football/teams/9557.png",
-          "winner": null
-        },
-        "away": {
-          "id": 28198,
-          "name": "Calcio Avola",
-          "logo": "https://media.api-sports.io/football/teams/28198.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1625197,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -33815,216 +33745,6 @@
     },
     {
       "fixture": {
-        "id": 1625990,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T17:00:00+03:30",
-        "timestamp": 1796563800,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 433,
-        "name": "Serie D - Girone H",
-        "country": "Italy",
-        "logo": "https://media.api-sports.io/football/leagues/433.png",
-        "flag": "https://media.api-sports.io/flags/it.svg",
-        "season": 2026,
-        "round": "Group H - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 9536,
-          "name": "Nardò",
-          "logo": "https://media.api-sports.io/football/teams/9536.png",
-          "winner": null
-        },
-        "away": {
-          "id": 9543,
-          "name": "Francavilla",
-          "logo": "https://media.api-sports.io/football/teams/9543.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1625991,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T17:00:00+03:30",
-        "timestamp": 1796563800,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 433,
-        "name": "Serie D - Girone H",
-        "country": "Italy",
-        "logo": "https://media.api-sports.io/football/leagues/433.png",
-        "flag": "https://media.api-sports.io/flags/it.svg",
-        "season": 2026,
-        "round": "Group H - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 1703,
-          "name": "Bisceglie",
-          "logo": "https://media.api-sports.io/football/teams/1703.png",
-          "winner": null
-        },
-        "away": {
-          "id": 5608,
-          "name": "Turris",
-          "logo": "https://media.api-sports.io/football/teams/5608.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1625992,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T17:00:00+03:30",
-        "timestamp": 1796563800,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": "Franco Fanuzzi",
-          "city": "Brindisi"
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 433,
-        "name": "Serie D - Girone H",
-        "country": "Italy",
-        "logo": "https://media.api-sports.io/football/leagues/433.png",
-        "flag": "https://media.api-sports.io/flags/it.svg",
-        "season": 2026,
-        "round": "Group H - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 9541,
-          "name": "Brindisi",
-          "logo": "https://media.api-sports.io/football/teams/9541.png",
-          "winner": null
-        },
-        "away": {
-          "id": 22313,
-          "name": "Manfredonia",
-          "logo": "https://media.api-sports.io/football/teams/22313.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1625993,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -34165,76 +33885,6 @@
     },
     {
       "fixture": {
-        "id": 1625995,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T17:00:00+03:30",
-        "timestamp": 1796563800,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 433,
-        "name": "Serie D - Girone H",
-        "country": "Italy",
-        "logo": "https://media.api-sports.io/football/leagues/433.png",
-        "flag": "https://media.api-sports.io/flags/it.svg",
-        "season": 2026,
-        "round": "Group H - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 19975,
-          "name": "Martina Franca",
-          "logo": "https://media.api-sports.io/football/teams/19975.png",
-          "winner": null
-        },
-        "away": {
-          "id": 9546,
-          "name": "Gravina",
-          "logo": "https://media.api-sports.io/football/teams/9546.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1625996,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -34277,76 +33927,6 @@
           "id": 1695,
           "name": "Fidelis Andria",
           "logo": "https://media.api-sports.io/football/teams/1695.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1625997,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T17:00:00+03:30",
-        "timestamp": 1796563800,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 433,
-        "name": "Serie D - Girone H",
-        "country": "Italy",
-        "logo": "https://media.api-sports.io/football/leagues/433.png",
-        "flag": "https://media.api-sports.io/flags/it.svg",
-        "season": 2026,
-        "round": "Group H - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 9548,
-          "name": "Nocerina",
-          "logo": "https://media.api-sports.io/football/teams/9548.png",
-          "winner": null
-        },
-        "away": {
-          "id": 17858,
-          "name": "Real Aversa",
-          "logo": "https://media.api-sports.io/football/teams/17858.png",
           "winner": null
         }
       },
@@ -36056,7 +35636,7 @@
     {
       "fixture": {
         "id": 1553928,
-        "referee": null,
+        "referee": "D. Jeknic",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T17:30:00+03:30",
         "timestamp": 1796565600,
@@ -36126,7 +35706,7 @@
     {
       "fixture": {
         "id": 1553929,
-        "referee": null,
+        "referee": "M. Stefanovic",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T17:30:00+03:30",
         "timestamp": 1796565600,
@@ -36406,7 +35986,7 @@
     {
       "fixture": {
         "id": 1560093,
-        "referee": null,
+        "referee": "Pavel Orel",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T17:30:00+03:30",
         "timestamp": 1796565600,
@@ -37525,6 +37105,76 @@
     },
     {
       "fixture": {
+        "id": 1586663,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T17:30:00+03:30",
+        "timestamp": 1796565600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 84,
+        "name": "Regionalliga - Nord",
+        "country": "Germany",
+        "logo": "https://media.api-sports.io/football/leagues/84.png",
+        "flag": "https://media.api-sports.io/flags/de.svg",
+        "season": 2026,
+        "round": "North - 21",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9340,
+          "name": "Hamburger SV II",
+          "logo": "https://media.api-sports.io/football/teams/9340.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1649,
+          "name": "Weiche Flensburg",
+          "logo": "https://media.api-sports.io/football/teams/1649.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1589059,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -38156,7 +37806,7 @@
     {
       "fixture": {
         "id": 1601949,
-        "referee": null,
+        "referee": "F. Hajiyev",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T17:30:00+03:30",
         "timestamp": 1796565600,
@@ -38855,6 +38505,76 @@
     },
     {
       "fixture": {
+        "id": 1625196,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T17:30:00+03:30",
+        "timestamp": 1796565600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 434,
+        "name": "Serie D - Girone I",
+        "country": "Italy",
+        "logo": "https://media.api-sports.io/football/leagues/434.png",
+        "flag": "https://media.api-sports.io/flags/it.svg",
+        "season": 2026,
+        "round": "Group I - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9557,
+          "name": "Licata",
+          "logo": "https://media.api-sports.io/football/teams/9557.png",
+          "winner": null
+        },
+        "away": {
+          "id": 28198,
+          "name": "Calcio Avola",
+          "logo": "https://media.api-sports.io/football/teams/28198.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1625381,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -38897,6 +38617,146 @@
           "id": 18177,
           "name": "Varesina",
           "logo": "https://media.api-sports.io/football/teams/18177.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1625990,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T17:30:00+03:30",
+        "timestamp": 1796565600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 433,
+        "name": "Serie D - Girone H",
+        "country": "Italy",
+        "logo": "https://media.api-sports.io/football/leagues/433.png",
+        "flag": "https://media.api-sports.io/flags/it.svg",
+        "season": 2026,
+        "round": "Group H - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9536,
+          "name": "Nardò",
+          "logo": "https://media.api-sports.io/football/teams/9536.png",
+          "winner": null
+        },
+        "away": {
+          "id": 9543,
+          "name": "Francavilla",
+          "logo": "https://media.api-sports.io/football/teams/9543.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1625997,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T17:30:00+03:30",
+        "timestamp": 1796565600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 433,
+        "name": "Serie D - Girone H",
+        "country": "Italy",
+        "logo": "https://media.api-sports.io/football/leagues/433.png",
+        "flag": "https://media.api-sports.io/flags/it.svg",
+        "season": 2026,
+        "round": "Group H - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9548,
+          "name": "Nocerina",
+          "logo": "https://media.api-sports.io/football/teams/9548.png",
+          "winner": null
+        },
+        "away": {
+          "id": 17858,
+          "name": "Real Aversa",
+          "logo": "https://media.api-sports.io/football/teams/17858.png",
           "winner": null
         }
       },
@@ -40200,8 +40060,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Postponed",
+          "short": "PST",
           "elapsed": null,
           "extra": null
         }
@@ -40815,6 +40675,146 @@
     },
     {
       "fixture": {
+        "id": 1625992,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T18:00:00+03:30",
+        "timestamp": 1796567400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Franco Fanuzzi",
+          "city": "Brindisi"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 433,
+        "name": "Serie D - Girone H",
+        "country": "Italy",
+        "logo": "https://media.api-sports.io/football/leagues/433.png",
+        "flag": "https://media.api-sports.io/flags/it.svg",
+        "season": 2026,
+        "round": "Group H - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9541,
+          "name": "Brindisi",
+          "logo": "https://media.api-sports.io/football/teams/9541.png",
+          "winner": null
+        },
+        "away": {
+          "id": 22313,
+          "name": "Manfredonia",
+          "logo": "https://media.api-sports.io/football/teams/22313.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1625995,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T18:00:00+03:30",
+        "timestamp": 1796567400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 433,
+        "name": "Serie D - Girone H",
+        "country": "Italy",
+        "logo": "https://media.api-sports.io/football/leagues/433.png",
+        "flag": "https://media.api-sports.io/flags/it.svg",
+        "season": 2026,
+        "round": "Group H - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 19975,
+          "name": "Martina Franca",
+          "logo": "https://media.api-sports.io/football/teams/19975.png",
+          "winner": null
+        },
+        "away": {
+          "id": 9546,
+          "name": "Gravina",
+          "logo": "https://media.api-sports.io/football/teams/9546.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1646490,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -41306,7 +41306,7 @@
     {
       "fixture": {
         "id": 1570861,
-        "referee": null,
+        "referee": "O. Alvarez Rodriguez",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T18:30:00+03:30",
         "timestamp": 1796569200,
@@ -41316,7 +41316,7 @@
         },
         "venue": {
           "id": null,
-          "name": null,
+          "name": "Cidade Deportiva de Abegondo",
           "city": null
         },
         "status": {
@@ -41376,7 +41376,7 @@
     {
       "fixture": {
         "id": 1570863,
-        "referee": null,
+        "referee": "A. Juncal Moreira",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T18:30:00+03:30",
         "timestamp": 1796569200,
@@ -41446,7 +41446,7 @@
     {
       "fixture": {
         "id": 1571236,
-        "referee": null,
+        "referee": "A. Canovas",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T18:30:00+03:30",
         "timestamp": 1796569200,
@@ -47466,7 +47466,7 @@
     {
       "fixture": {
         "id": 1555438,
-        "referee": null,
+        "referee": "Luca Cibelli",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T19:00:00+03:30",
         "timestamp": 1796571000,
@@ -48515,6 +48515,76 @@
     },
     {
       "fixture": {
+        "id": 1625991,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T19:00:00+03:30",
+        "timestamp": 1796571000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 433,
+        "name": "Serie D - Girone H",
+        "country": "Italy",
+        "logo": "https://media.api-sports.io/football/leagues/433.png",
+        "flag": "https://media.api-sports.io/flags/it.svg",
+        "season": 2026,
+        "round": "Group H - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 1703,
+          "name": "Bisceglie",
+          "logo": "https://media.api-sports.io/football/teams/1703.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5608,
+          "name": "Turris",
+          "logo": "https://media.api-sports.io/football/teams/5608.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
         "id": 1629755,
         "referee": null,
         "timezone": "Asia/Tehran",
@@ -48977,6 +49047,76 @@
           "id": 4520,
           "name": "SOA",
           "logo": "https://media.api-sports.io/football/teams/4520.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1654047,
+        "referee": null,
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T19:00:00+03:30",
+        "timestamp": 1796571000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 386,
+        "name": "Ligue 1",
+        "country": "Ivory-Coast",
+        "logo": "https://media.api-sports.io/football/leagues/386.png",
+        "flag": "https://media.api-sports.io/flags/ci.svg",
+        "season": 2026,
+        "round": "Regular Season - 8",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 6346,
+          "name": "SOL",
+          "logo": "https://media.api-sports.io/football/teams/6346.png",
+          "winner": null
+        },
+        "away": {
+          "id": 4516,
+          "name": "Bouaké",
+          "logo": "https://media.api-sports.io/football/teams/4516.png",
           "winner": null
         }
       },
@@ -49496,7 +49636,7 @@
     {
       "fixture": {
         "id": 1553933,
-        "referee": null,
+        "referee": "N. Minakovic",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T19:30:00+03:30",
         "timestamp": 1796572800,
@@ -49566,7 +49706,7 @@
     {
       "fixture": {
         "id": 1558300,
-        "referee": null,
+        "referee": "M. Kuropatwa",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T19:30:00+03:30",
         "timestamp": 1796572800,
@@ -50266,7 +50406,7 @@
     {
       "fixture": {
         "id": 1585850,
-        "referee": null,
+        "referee": "Resat Onur Coskunses",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T19:30:00+03:30",
         "timestamp": 1796572800,
@@ -52576,7 +52716,7 @@
     {
       "fixture": {
         "id": 1561463,
-        "referee": null,
+        "referee": "Anton Frolov",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T20:00:00+03:30",
         "timestamp": 1796574600,
@@ -53355,7 +53495,7 @@
           "second": null
         },
         "venue": {
-          "id": null,
+          "id": 3999,
           "name": "Stade Aline Sitoe Diatta",
           "city": "Ziguinchor"
         },
@@ -53495,7 +53635,7 @@
           "second": null
         },
         "venue": {
-          "id": null,
+          "id": 4002,
           "name": "Stade Caroline Faye",
           "city": "Mbour"
         },
@@ -54046,7 +54186,7 @@
     {
       "fixture": {
         "id": 1560092,
-        "referee": null,
+        "referee": "Dominik Stary",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T20:30:00+03:30",
         "timestamp": 1796576400,
@@ -54746,7 +54886,7 @@
     {
       "fixture": {
         "id": 1570859,
-        "referee": null,
+        "referee": "G. Gonzalez Paez",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T20:45:00+03:30",
         "timestamp": 1796577300,
@@ -54816,7 +54956,7 @@
     {
       "fixture": {
         "id": 1571239,
-        "referee": null,
+        "referee": "F. Roman",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T20:45:00+03:30",
         "timestamp": 1796577300,
@@ -56495,76 +56635,6 @@
     },
     {
       "fixture": {
-        "id": 1654047,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T21:30:00+03:30",
-        "timestamp": 1796580000,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 386,
-        "name": "Ligue 1",
-        "country": "Ivory-Coast",
-        "logo": "https://media.api-sports.io/football/leagues/386.png",
-        "flag": "https://media.api-sports.io/flags/ci.svg",
-        "season": 2026,
-        "round": "Regular Season - 8",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 6346,
-          "name": "SOL",
-          "logo": "https://media.api-sports.io/football/teams/6346.png",
-          "winner": null
-        },
-        "away": {
-          "id": 4516,
-          "name": "Bouaké",
-          "logo": "https://media.api-sports.io/football/teams/4516.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
         "id": 1494821,
         "referee": "Rohit Saggi",
         "timezone": "Asia/Tehran",
@@ -56817,76 +56887,6 @@
           "id": 6958,
           "name": "Stal Stalowa Wola",
           "logo": "https://media.api-sports.io/football/teams/6958.png",
-          "winner": null
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "extratime": {
-          "home": null,
-          "away": null
-        },
-        "penalty": {
-          "home": null,
-          "away": null
-        }
-      }
-    },
-    {
-      "fixture": {
-        "id": 1571243,
-        "referee": null,
-        "timezone": "Asia/Tehran",
-        "date": "2026-12-06T22:00:00+03:30",
-        "timestamp": 1796581800,
-        "periods": {
-          "first": null,
-          "second": null
-        },
-        "venue": {
-          "id": null,
-          "name": "Estadi Municipal de Can Misses",
-          "city": "Ibiza"
-        },
-        "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
-          "extra": null
-        }
-      },
-      "league": {
-        "id": 436,
-        "name": "Primera División RFEF - Group 2",
-        "country": "Spain",
-        "logo": "https://media.api-sports.io/football/leagues/436.png",
-        "flag": "https://media.api-sports.io/flags/es.svg",
-        "season": 2026,
-        "round": "Group 2 - 15",
-        "standings": true
-      },
-      "teams": {
-        "home": {
-          "id": 9390,
-          "name": "Ibiza",
-          "logo": "https://media.api-sports.io/football/teams/9390.png",
-          "winner": null
-        },
-        "away": {
-          "id": 714,
-          "name": "Gimnastic",
-          "logo": "https://media.api-sports.io/football/teams/714.png",
           "winner": null
         }
       },
@@ -57476,7 +57476,7 @@
     {
       "fixture": {
         "id": 1570864,
-        "referee": null,
+        "referee": "L. Balle Reus",
         "timezone": "Asia/Tehran",
         "date": "2026-12-06T23:00:00+03:30",
         "timestamp": 1796585400,
@@ -57517,6 +57517,76 @@
           "id": 5281,
           "name": "Unionistas de Salamanca",
           "logo": "https://media.api-sports.io/football/teams/5281.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1571243,
+        "referee": "A. Mogio",
+        "timezone": "Asia/Tehran",
+        "date": "2026-12-06T23:00:00+03:30",
+        "timestamp": 1796585400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Estadi Municipal de Can Misses",
+          "city": "Ibiza"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 436,
+        "name": "Primera División RFEF - Group 2",
+        "country": "Spain",
+        "logo": "https://media.api-sports.io/football/leagues/436.png",
+        "flag": "https://media.api-sports.io/flags/es.svg",
+        "season": 2026,
+        "round": "Group 2 - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9390,
+          "name": "Ibiza",
+          "logo": "https://media.api-sports.io/football/teams/9390.png",
+          "winner": null
+        },
+        "away": {
+          "id": 714,
+          "name": "Gimnastic",
+          "logo": "https://media.api-sports.io/football/teams/714.png",
           "winner": null
         }
       },
