@@ -1,3 +1,4 @@
+
 name: Build Football Plus
 
 on:
@@ -93,6 +94,14 @@ jobs:
       - name: Build Android APK for ARM devices
         run: flutter build apk --release --target-platform android-arm,android-arm64
 
+      - name: Calculate APK SHA-256
+        shell: bash
+        run: |
+          set -e
+          APK="build/app/outputs/flutter-apk/app-release.apk"
+          test -f "$APK"
+          sha256sum "$APK" | tee "$APK.sha256"
+
       - name: Build Web
         run: flutter build web --release --base-href /football-plus/
 
@@ -102,5 +111,6 @@ jobs:
           name: football-plus-builds
           path: |
             build/app/outputs/flutter-apk/app-release.apk
+            build/app/outputs/flutter-apk/app-release.apk.sha256
             build/web/
           if-no-files-found: error
