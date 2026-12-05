@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-05T20:15:46.193666+03:30",
+  "fetched_at": "2026-12-05T22:08:03.687986+03:30",
   "results": [
     {
       "fixture": {
@@ -286,62 +286,6 @@
     },
     {
       "fixture": {
-        "id": 560671,
-        "date": "2026-12-02T23:45:00+03:30",
-        "timestamp": 1796242500,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 13
-      },
-      "teams": {
-        "home": {
-          "id": 1044,
-          "name": "AFC Bournemouth",
-          "logo": "https://crests.football-data.org/bournemouth.png",
-          "winner": false
-        },
-        "away": {
-          "id": 397,
-          "name": "Brighton & Hove Albion FC",
-          "logo": "https://crests.football-data.org/397.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 0
-        },
-        "winner": "DRAW"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 560667,
         "date": "2026-12-02T23:45:00+03:30",
         "timestamp": 1796242500,
@@ -391,6 +335,62 @@
         "fulltime": {
           "home": 1,
           "away": 1
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560671,
+        "date": "2026-12-02T23:45:00+03:30",
+        "timestamp": 1796242500,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 13
+      },
+      "teams": {
+        "home": {
+          "id": 1044,
+          "name": "AFC Bournemouth",
+          "logo": "https://crests.football-data.org/bournemouth.png",
+          "winner": false
+        },
+        "away": {
+          "id": 397,
+          "name": "Brighton & Hove Albion FC",
+          "logo": "https://crests.football-data.org/397.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
         },
         "winner": "DRAW"
       },
