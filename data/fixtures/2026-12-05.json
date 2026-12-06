@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-06T10:21:40.991555+03:30",
+  "fetched_at": "2026-12-06T13:13:00.870552+03:30",
   "results": [
     {
       "fixture": {
@@ -902,62 +902,6 @@
     },
     {
       "fixture": {
-        "id": 564776,
-        "date": "2026-12-05T21:00:00+03:30",
-        "timestamp": 1796491800,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2014,
-        "name": "Primera Division",
-        "country": "Spain",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "flag": "https://crests.football-data.org/760.svg",
-        "season": "2026",
-        "round": 15
-      },
-      "teams": {
-        "home": {
-          "id": 94,
-          "name": "Villarreal CF",
-          "logo": "https://crests.football-data.org/94.png",
-          "winner": true
-        },
-        "away": {
-          "id": 92,
-          "name": "Real Sociedad de Fútbol",
-          "logo": "https://crests.football-data.org/92.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 1
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 565878,
         "date": "2026-12-05T21:00:00+03:30",
         "timestamp": 1796491800,
@@ -1006,6 +950,62 @@
         },
         "fulltime": {
           "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 564776,
+        "date": "2026-12-05T21:00:00+03:30",
+        "timestamp": 1796491800,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2014,
+        "name": "Primera Division",
+        "country": "Spain",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": "2026",
+        "round": 15
+      },
+      "teams": {
+        "home": {
+          "id": 94,
+          "name": "Villarreal CF",
+          "logo": "https://crests.football-data.org/94.png",
+          "winner": true
+        },
+        "away": {
+          "id": 92,
+          "name": "Real Sociedad de Fútbol",
+          "logo": "https://crests.football-data.org/92.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 3,
           "away": 1
         },
         "winner": "HOME_TEAM"
@@ -1063,6 +1063,118 @@
         "fulltime": {
           "home": 0,
           "away": 1
+        },
+        "winner": "AWAY_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 559604,
+        "date": "2026-12-05T23:15:00+03:30",
+        "timestamp": 1796499900,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2015,
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "https://crests.football-data.org/FL1.png",
+        "flag": "https://crests.football-data.org/773.svg",
+        "season": "2026",
+        "round": 13
+      },
+      "teams": {
+        "home": {
+          "id": 548,
+          "name": "AS Monaco FC",
+          "logo": "https://crests.football-data.org/548.png",
+          "winner": true
+        },
+        "away": {
+          "id": 532,
+          "name": "Angers SCO",
+          "logo": "https://crests.football-data.org/532.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 559610,
+        "date": "2026-12-05T23:15:00+03:30",
+        "timestamp": 1796499900,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2015,
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "https://crests.football-data.org/FL1.png",
+        "flag": "https://crests.football-data.org/773.svg",
+        "season": "2026",
+        "round": 13
+      },
+      "teams": {
+        "home": {
+          "id": 576,
+          "name": "RC Strasbourg Alsace",
+          "logo": "https://crests.football-data.org/576.png",
+          "winner": false
+        },
+        "away": {
+          "id": 525,
+          "name": "FC Lorient",
+          "logo": "https://crests.football-data.org/525.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 2
         },
         "winner": "AWAY_TEAM"
       },
@@ -1182,9 +1294,9 @@
     },
     {
       "fixture": {
-        "id": 559604,
-        "date": "2026-12-05T23:15:00+03:30",
-        "timestamp": 1796499900,
+        "id": 564773,
+        "date": "2026-12-05T23:30:00+03:30",
+        "timestamp": 1796500800,
         "timezone": "Asia/Tehran",
         "venue": {
           "name": null,
@@ -1197,98 +1309,42 @@
         }
       },
       "league": {
-        "id": 2015,
-        "name": "Ligue 1",
-        "country": "France",
-        "logo": "https://crests.football-data.org/FL1.png",
-        "flag": "https://crests.football-data.org/773.svg",
+        "id": 2014,
+        "name": "Primera Division",
+        "country": "Spain",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "flag": "https://crests.football-data.org/760.svg",
         "season": "2026",
-        "round": 13
+        "round": 15
       },
       "teams": {
         "home": {
-          "id": 548,
-          "name": "AS Monaco FC",
-          "logo": "https://crests.football-data.org/548.png",
+          "id": 81,
+          "name": "FC Barcelona",
+          "logo": "https://crests.football-data.org/81.png",
           "winner": true
         },
         "away": {
-          "id": 532,
-          "name": "Angers SCO",
-          "logo": "https://crests.football-data.org/532.png",
+          "id": 558,
+          "name": "RC Celta de Vigo",
+          "logo": "https://crests.football-data.org/558.png",
           "winner": false
         }
       },
       "goals": {
-        "home": 2,
+        "home": 4,
         "away": 1
       },
       "score": {
         "halftime": {
           "home": 1,
-          "away": 1
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 559610,
-        "date": "2026-12-05T23:15:00+03:30",
-        "timestamp": 1796499900,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2015,
-        "name": "Ligue 1",
-        "country": "France",
-        "logo": "https://crests.football-data.org/FL1.png",
-        "flag": "https://crests.football-data.org/773.svg",
-        "season": "2026",
-        "round": 13
-      },
-      "teams": {
-        "home": {
-          "id": 576,
-          "name": "RC Strasbourg Alsace",
-          "logo": "https://crests.football-data.org/576.png",
-          "winner": false
-        },
-        "away": {
-          "id": 525,
-          "name": "FC Lorient",
-          "logo": "https://crests.football-data.org/525.png",
-          "winner": true
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 2
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
           "away": 0
         },
         "fulltime": {
-          "home": 0,
-          "away": 2
+          "home": 4,
+          "away": 1
         },
-        "winner": "AWAY_TEAM"
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -1345,62 +1401,6 @@
           "away": 1
         },
         "winner": "DRAW"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 564773,
-        "date": "2026-12-05T23:30:00+03:30",
-        "timestamp": 1796500800,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2014,
-        "name": "Primera Division",
-        "country": "Spain",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "flag": "https://crests.football-data.org/760.svg",
-        "season": "2026",
-        "round": 15
-      },
-      "teams": {
-        "home": {
-          "id": 81,
-          "name": "FC Barcelona",
-          "logo": "https://crests.football-data.org/81.png",
-          "winner": true
-        },
-        "away": {
-          "id": 558,
-          "name": "RC Celta de Vigo",
-          "logo": "https://crests.football-data.org/558.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 1
-      },
-      "score": {
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 4,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     }
