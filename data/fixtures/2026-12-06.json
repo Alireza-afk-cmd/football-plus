@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-06T22:05:00.292316+03:30",
+  "fetched_at": "2026-12-07T01:06:57.412765+03:30",
   "results": [
     {
       "fixture": {
@@ -631,8 +631,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "1H",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -660,7 +660,7 @@
         }
       },
       "goals": {
-        "home": 2,
+        "home": 4,
         "away": 0
       },
       "score": {
@@ -669,7 +669,7 @@
           "away": 0
         },
         "fulltime": {
-          "home": 2,
+          "home": 4,
           "away": 0
         },
         "winner": "HOME_TEAM"
@@ -687,8 +687,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "1H",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -712,12 +712,12 @@
           "id": 95,
           "name": "Valencia CF",
           "logo": "https://crests.football-data.org/95.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
         "home": 0,
-        "away": 0
+        "away": 3
       },
       "score": {
         "halftime": {
@@ -726,65 +726,9 @@
         },
         "fulltime": {
           "home": 0,
-          "away": 0
+          "away": 3
         },
-        "winner": "DRAW"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 558505,
-        "date": "2026-12-06T23:15:00+03:30",
-        "timestamp": 1796586300,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2019,
-        "name": "Serie A",
-        "country": "Italy",
-        "logo": "https://crests.football-data.org/c111.png",
-        "flag": "https://crests.football-data.org/784.svg",
-        "season": "2026",
-        "round": 14
-      },
-      "teams": {
-        "home": {
-          "id": 98,
-          "name": "AC Milan",
-          "logo": "https://crests.football-data.org/98.png",
-          "winner": false
-        },
-        "away": {
-          "id": 112,
-          "name": "Parma Calcio 1913",
-          "logo": "https://crests.football-data.org/112.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -799,8 +743,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "1H",
           "elapsed": null
         }
       },
@@ -824,23 +768,79 @@
           "id": 522,
           "name": "OGC Nice",
           "logo": "https://crests.football-data.org/522.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
+        "winner": "AWAY_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 558505,
+        "date": "2026-12-06T23:15:00+03:30",
+        "timestamp": 1796586300,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "IN_PLAY",
+          "short": "1H",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2019,
+        "name": "Serie A",
+        "country": "Italy",
+        "logo": "https://crests.football-data.org/c111.png",
+        "flag": "https://crests.football-data.org/784.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 98,
+          "name": "AC Milan",
+          "logo": "https://crests.football-data.org/98.png",
+          "winner": true
+        },
+        "away": {
+          "id": 112,
+          "name": "Parma Calcio 1913",
+          "logo": "https://crests.football-data.org/112.png",
           "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -855,8 +855,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "1H",
           "elapsed": null
         }
       },
@@ -884,19 +884,19 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 4
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 4
         },
-        "winner": null
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     }

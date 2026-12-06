@@ -2,6 +2,175 @@
   "date": "2026-12-07",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-06T22:05:00.292316+03:30",
-  "results": []
+  "fetched_at": "2026-12-07T01:06:57.412765+03:30",
+  "results": [
+    {
+      "fixture": {
+        "id": 558506,
+        "date": "2026-12-07T21:00:00+03:30",
+        "timestamp": 1796664600,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2019,
+        "name": "Serie A",
+        "country": "Italy",
+        "logo": "https://crests.football-data.org/c111.png",
+        "flag": "https://crests.football-data.org/784.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 454,
+          "name": "Venezia FC",
+          "logo": "https://crests.football-data.org/454.png",
+          "winner": false
+        },
+        "away": {
+          "id": 471,
+          "name": "US Sassuolo Calcio",
+          "logo": "https://crests.football-data.org/471.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 558503,
+        "date": "2026-12-07T23:15:00+03:30",
+        "timestamp": 1796672700,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2019,
+        "name": "Serie A",
+        "country": "Italy",
+        "logo": "https://crests.football-data.org/c111.png",
+        "flag": "https://crests.football-data.org/784.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 99,
+          "name": "ACF Fiorentina",
+          "logo": "https://crests.football-data.org/99.png",
+          "winner": false
+        },
+        "away": {
+          "id": 104,
+          "name": "Cagliari Calcio",
+          "logo": "https://crests.football-data.org/104.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 564769,
+        "date": "2026-12-07T23:30:00+03:30",
+        "timestamp": 1796673600,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2014,
+        "name": "Primera Division",
+        "country": "Spain",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": "2026",
+        "round": 15
+      },
+      "teams": {
+        "home": {
+          "id": 559,
+          "name": "Sevilla FC",
+          "logo": "https://crests.football-data.org/559.png",
+          "winner": false
+        },
+        "away": {
+          "id": 84,
+          "name": "Málaga CF",
+          "logo": "https://crests.football-data.org/84.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    }
+  ]
 }
