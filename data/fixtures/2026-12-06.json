@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-07T01:06:57.412765+03:30",
+  "fetched_at": "2026-12-07T04:11:13.762183+03:30",
   "results": [
     {
       "fixture": {
@@ -743,8 +743,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "1H",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -762,18 +762,18 @@
           "id": 516,
           "name": "Olympique de Marseille",
           "logo": "https://crests.football-data.org/516.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 522,
           "name": "OGC Nice",
           "logo": "https://crests.football-data.org/522.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
-        "away": 1
+        "home": 1,
+        "away": 0
       },
       "score": {
         "halftime": {
@@ -781,10 +781,10 @@
           "away": 0
         },
         "fulltime": {
-          "home": 0,
-          "away": 1
+          "home": 1,
+          "away": 0
         },
-        "winner": "AWAY_TEAM"
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -799,8 +799,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "1H",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -855,8 +855,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "1H",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -880,12 +880,12 @@
           "id": 90,
           "name": "Real Betis Balompié",
           "logo": "https://crests.football-data.org/90.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": 4,
-        "away": 4
+        "home": 5,
+        "away": 6
       },
       "score": {
         "halftime": {
@@ -893,10 +893,10 @@
           "away": 1
         },
         "fulltime": {
-          "home": 4,
-          "away": 4
+          "home": 5,
+          "away": 6
         },
-        "winner": "DRAW"
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     }
