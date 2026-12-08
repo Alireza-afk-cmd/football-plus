@@ -157,7 +157,13 @@ class _MatchesPageState extends State<MatchesPage>
       if (decoded is! Map || decoded['results'] is! List) {
         throw const FormatException('ساختار فایل مسابقات معتبر نیست.');
       }
-      return List<dynamic>.from(decoded['results'] as List);
+      const allowedCompetitionCodes = {
+        'PL', 'PD', 'SA', 'BL1', 'FL1', 'CL', 'WC'
+      };
+      return List<dynamic>.from(decoded['results'] as List).where((item) {
+        final code = item['league']?['code']?.toString() ?? '';
+        return code.isEmpty || allowedCompetitionCodes.contains(code);
+      }).toList();
     }
 
     final values = await Future.wait([loadDay(today), loadDay(tomorrow)]);
@@ -193,6 +199,8 @@ class _MatchesPageState extends State<MatchesPage>
     if (status == 'PST') return 'تعویق';
     if (status == 'CANC') return 'لغو';
     if (status == 'ABD') return 'متوقف';
+    if (status == 'SUSP') return 'معلق';
+    if (status == 'AWD') return 'نتیجه اعلام‌شده';
     return _kickoffTime(fixture);
   }
 
@@ -308,7 +316,7 @@ class _MatchesPageState extends State<MatchesPage>
     final homeTeam = item['teams']?['home'];
     final awayTeam = item['teams']?['away'];
     final status = item['fixture']?['status']?['short']?.toString() ?? '';
-    final isPlayed = {'FT', 'AET', 'PEN', '1H', 'HT', '2H', 'ET', 'BT', 'P', 'LIVE'}.contains(status);
+    final isPlayed = {'FT', 'AET', 'PEN', 'AWD', '1H', 'HT', '2H', 'ET', 'BT', 'P', 'LIVE'}.contains(status);
 
     return Container(
       margin: const EdgeInsets.only(bottom: 11),
