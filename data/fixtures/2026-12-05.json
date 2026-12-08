@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-08T22:16:49.371031+03:30",
+  "fetched_at": "2026-12-09T01:14:17.142565+03:30",
   "results": [
     {
       "fixture": {
@@ -211,146 +211,6 @@
           "away": 0
         },
         "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 565879,
-        "date": "2026-12-05T18:00:00+03:30",
-        "timestamp": 1796481000,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2002,
-        "code": "BL1",
-        "name": "Bundesliga",
-        "country": "Germany",
-        "logo": "https://crests.football-data.org/BL1.png",
-        "flag": "https://crests.football-data.org/759.svg",
-        "season": "2026",
-        "round": 12
-      },
-      "teams": {
-        "home": {
-          "id": 721,
-          "name": "RB Leipzig",
-          "logo": "https://crests.football-data.org/721.png",
-          "winner": false
-        },
-        "away": {
-          "id": 15,
-          "name": "1. FSV Mainz 05",
-          "logo": "https://crests.football-data.org/15.png",
-          "winner": true
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 3
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 1
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 3
-        },
-        "winner": "AWAY_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 565875,
-        "date": "2026-12-05T18:00:00+03:30",
-        "timestamp": 1796481000,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2002,
-        "code": "BL1",
-        "name": "Bundesliga",
-        "country": "Germany",
-        "logo": "https://crests.football-data.org/BL1.png",
-        "flag": "https://crests.football-data.org/759.svg",
-        "season": "2026",
-        "round": 12
-      },
-      "teams": {
-        "home": {
-          "id": 28,
-          "name": "1. FC Union Berlin",
-          "logo": "https://crests.football-data.org/28.png",
-          "winner": false
-        },
-        "away": {
-          "id": 7,
-          "name": "Hamburger SV",
-          "logo": "https://crests.football-data.org/7.png",
-          "winner": true
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 2
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 1
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 2
-        },
-        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -566,6 +426,216 @@
     },
     {
       "fixture": {
+        "id": 565879,
+        "date": "2026-12-05T18:00:00+03:30",
+        "timestamp": 1796481000,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2002,
+        "code": "BL1",
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "https://crests.football-data.org/BL1.png",
+        "flag": "https://crests.football-data.org/759.svg",
+        "season": "2026",
+        "round": 12
+      },
+      "teams": {
+        "home": {
+          "id": 721,
+          "name": "RB Leipzig",
+          "logo": "https://crests.football-data.org/721.png",
+          "winner": false
+        },
+        "away": {
+          "id": 15,
+          "name": "1. FSV Mainz 05",
+          "logo": "https://crests.football-data.org/15.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 3
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 3
+        },
+        "winner": "AWAY_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 565875,
+        "date": "2026-12-05T18:00:00+03:30",
+        "timestamp": 1796481000,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2002,
+        "code": "BL1",
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "https://crests.football-data.org/BL1.png",
+        "flag": "https://crests.football-data.org/759.svg",
+        "season": "2026",
+        "round": 12
+      },
+      "teams": {
+        "home": {
+          "id": 28,
+          "name": "1. FC Union Berlin",
+          "logo": "https://crests.football-data.org/28.png",
+          "winner": false
+        },
+        "away": {
+          "id": 7,
+          "name": "Hamburger SV",
+          "logo": "https://crests.football-data.org/7.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 2
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
+        "winner": "AWAY_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560679,
+        "date": "2026-12-05T18:30:00+03:30",
+        "timestamp": 1796482800,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 58,
+          "name": "Aston Villa FC",
+          "logo": "https://crests.football-data.org/58.png",
+          "winner": false
+        },
+        "away": {
+          "id": 354,
+          "name": "Crystal Palace FC",
+          "logo": "https://crests.football-data.org/354.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 0,
+          "away": 3
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 3
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
         "id": 560678,
         "date": "2026-12-05T18:30:00+03:30",
         "timestamp": 1796482800,
@@ -701,76 +771,6 @@
           "away": 1
         },
         "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560679,
-        "date": "2026-12-05T18:30:00+03:30",
-        "timestamp": 1796482800,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 14
-      },
-      "teams": {
-        "home": {
-          "id": 58,
-          "name": "Aston Villa FC",
-          "logo": "https://crests.football-data.org/58.png",
-          "winner": false
-        },
-        "away": {
-          "id": 354,
-          "name": "Crystal Palace FC",
-          "logo": "https://crests.football-data.org/354.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 3
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 0,
-          "away": 3
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 3
-        },
-        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
@@ -1126,6 +1126,76 @@
     },
     {
       "fixture": {
+        "id": 564776,
+        "date": "2026-12-05T21:00:00+03:30",
+        "timestamp": 1796491800,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2014,
+        "code": "PD",
+        "name": "Primera Division",
+        "country": "Spain",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": "2026",
+        "round": 15
+      },
+      "teams": {
+        "home": {
+          "id": 94,
+          "name": "Villarreal CF",
+          "logo": "https://crests.football-data.org/94.png",
+          "winner": true
+        },
+        "away": {
+          "id": 92,
+          "name": "Real Sociedad de Fútbol",
+          "logo": "https://crests.football-data.org/92.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
         "id": 560680,
         "date": "2026-12-05T21:00:00+03:30",
         "timestamp": 1796491800,
@@ -1196,9 +1266,9 @@
     },
     {
       "fixture": {
-        "id": 564776,
-        "date": "2026-12-05T21:00:00+03:30",
-        "timestamp": 1796491800,
+        "id": 559611,
+        "date": "2026-12-05T23:15:00+03:30",
+        "timestamp": 1796499900,
         "timezone": "Asia/Tehran",
         "venue": {
           "name": null,
@@ -1211,32 +1281,32 @@
         }
       },
       "league": {
-        "id": 2014,
-        "code": "PD",
-        "name": "Primera Division",
-        "country": "Spain",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "flag": "https://crests.football-data.org/760.svg",
+        "id": 2015,
+        "code": "FL1",
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "https://crests.football-data.org/FL1.png",
+        "flag": "https://crests.football-data.org/773.svg",
         "season": "2026",
-        "round": 15
+        "round": 13
       },
       "teams": {
         "home": {
-          "id": 94,
-          "name": "Villarreal CF",
-          "logo": "https://crests.football-data.org/94.png",
-          "winner": true
+          "id": 1045,
+          "name": "Paris FC",
+          "logo": "https://crests.football-data.org/1045.png",
+          "winner": false
         },
         "away": {
-          "id": 92,
-          "name": "Real Sociedad de Fútbol",
-          "logo": "https://crests.football-data.org/92.png",
+          "id": 535,
+          "name": "Le Mans FC",
+          "logo": "https://crests.football-data.org/535.png",
           "winner": false
         }
       },
       "goals": {
-        "home": 3,
-        "away": 1
+        "home": 0,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
@@ -1257,10 +1327,80 @@
           "away": null
         },
         "fulltime": {
-          "home": 3,
+          "home": 0,
+          "away": 0
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 559605,
+        "date": "2026-12-05T23:15:00+03:30",
+        "timestamp": 1796499900,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2015,
+        "code": "FL1",
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "https://crests.football-data.org/FL1.png",
+        "flag": "https://crests.football-data.org/773.svg",
+        "season": "2026",
+        "round": 13
+      },
+      "teams": {
+        "home": {
+          "id": 546,
+          "name": "Racing Club de Lens",
+          "logo": "https://crests.football-data.org/546.png",
+          "winner": false
+        },
+        "away": {
+          "id": 533,
+          "name": "Le Havre AC",
+          "logo": "https://crests.football-data.org/533.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 0,
           "away": 1
         },
-        "winner": "HOME_TEAM"
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -1476,9 +1616,9 @@
     },
     {
       "fixture": {
-        "id": 559605,
-        "date": "2026-12-05T23:15:00+03:30",
-        "timestamp": 1796499900,
+        "id": 560677,
+        "date": "2026-12-05T23:30:00+03:30",
+        "timestamp": 1796500800,
         "timezone": "Asia/Tehran",
         "venue": {
           "name": null,
@@ -1491,31 +1631,31 @@
         }
       },
       "league": {
-        "id": 2015,
-        "code": "FL1",
-        "name": "Ligue 1",
-        "country": "France",
-        "logo": "https://crests.football-data.org/FL1.png",
-        "flag": "https://crests.football-data.org/773.svg",
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
         "season": "2026",
-        "round": 13
+        "round": 14
       },
       "teams": {
         "home": {
-          "id": 546,
-          "name": "Racing Club de Lens",
-          "logo": "https://crests.football-data.org/546.png",
+          "id": 402,
+          "name": "Brentford FC",
+          "logo": "https://crests.football-data.org/402.png",
           "winner": false
         },
         "away": {
-          "id": 533,
-          "name": "Le Havre AC",
-          "logo": "https://crests.football-data.org/533.png",
-          "winner": true
+          "id": 65,
+          "name": "Manchester City FC",
+          "logo": "https://crests.football-data.org/65.png",
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "score": {
@@ -1537,78 +1677,8 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
+          "home": 1,
           "away": 1
-        },
-        "winner": "AWAY_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 559611,
-        "date": "2026-12-05T23:15:00+03:30",
-        "timestamp": 1796499900,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2015,
-        "code": "FL1",
-        "name": "Ligue 1",
-        "country": "France",
-        "logo": "https://crests.football-data.org/FL1.png",
-        "flag": "https://crests.football-data.org/773.svg",
-        "season": "2026",
-        "round": 13
-      },
-      "teams": {
-        "home": {
-          "id": 1045,
-          "name": "Paris FC",
-          "logo": "https://crests.football-data.org/1045.png",
-          "winner": false
-        },
-        "away": {
-          "id": 535,
-          "name": "Le Mans FC",
-          "logo": "https://crests.football-data.org/535.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 0
         },
         "winner": "DRAW"
       },
@@ -1681,76 +1751,6 @@
           "away": 1
         },
         "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560677,
-        "date": "2026-12-05T23:30:00+03:30",
-        "timestamp": 1796500800,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 14
-      },
-      "teams": {
-        "home": {
-          "id": 402,
-          "name": "Brentford FC",
-          "logo": "https://crests.football-data.org/402.png",
-          "winner": false
-        },
-        "away": {
-          "id": 65,
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 1
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 1
-        },
-        "winner": "DRAW"
       },
       "source": "football-data.org"
     }
