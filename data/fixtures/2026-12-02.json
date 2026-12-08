@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-08T01:17:09.849525+03:30",
+  "fetched_at": "2026-12-08T04:19:27.715293+03:30",
   "results": [
     {
       "fixture": {
@@ -57,6 +57,62 @@
           "away": 4
         },
         "winner": "AWAY_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560663,
+        "date": "2026-12-02T23:00:00+03:30",
+        "timestamp": 1796239800,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 13
+      },
+      "teams": {
+        "home": {
+          "id": 64,
+          "name": "Liverpool FC",
+          "logo": "https://crests.football-data.org/64.png",
+          "winner": true
+        },
+        "away": {
+          "id": 71,
+          "name": "Sunderland AFC",
+          "logo": "https://crests.football-data.org/71.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -118,7 +174,7 @@
     },
     {
       "fixture": {
-        "id": 560663,
+        "id": 560669,
         "date": "2026-12-02T23:00:00+03:30",
         "timestamp": 1796239800,
         "timezone": "Asia/Tehran",
@@ -143,30 +199,30 @@
       },
       "teams": {
         "home": {
-          "id": 64,
-          "name": "Liverpool FC",
-          "logo": "https://crests.football-data.org/64.png",
+          "id": 65,
+          "name": "Manchester City FC",
+          "logo": "https://crests.football-data.org/65.png",
           "winner": true
         },
         "away": {
-          "id": 71,
-          "name": "Sunderland AFC",
-          "logo": "https://crests.football-data.org/71.png",
+          "id": 341,
+          "name": "Leeds United FC",
+          "logo": "https://crests.football-data.org/341.png",
           "winner": false
         }
       },
       "goals": {
         "home": 2,
-        "away": 1
+        "away": 0
       },
       "score": {
         "halftime": {
-          "home": 1,
-          "away": 1
+          "home": 2,
+          "away": 0
         },
         "fulltime": {
           "home": 2,
-          "away": 1
+          "away": 0
         },
         "winner": "HOME_TEAM"
       },
@@ -230,62 +286,6 @@
     },
     {
       "fixture": {
-        "id": 560669,
-        "date": "2026-12-02T23:00:00+03:30",
-        "timestamp": 1796239800,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 13
-      },
-      "teams": {
-        "home": {
-          "id": 65,
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png",
-          "winner": true
-        },
-        "away": {
-          "id": 341,
-          "name": "Leeds United FC",
-          "logo": "https://crests.football-data.org/341.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 0
-      },
-      "score": {
-        "halftime": {
-          "home": 2,
-          "away": 0
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 0
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 560670,
         "date": "2026-12-02T23:45:00+03:30",
         "timestamp": 1796242500,
@@ -331,62 +331,6 @@
         "halftime": {
           "home": 1,
           "away": 0
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560666,
-        "date": "2026-12-02T23:45:00+03:30",
-        "timestamp": 1796242500,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 13
-      },
-      "teams": {
-        "home": {
-          "id": 58,
-          "name": "Aston Villa FC",
-          "logo": "https://crests.football-data.org/58.png",
-          "winner": true
-        },
-        "away": {
-          "id": 62,
-          "name": "Everton FC",
-          "logo": "https://crests.football-data.org/62.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
-      },
-      "score": {
-        "halftime": {
-          "home": 0,
-          "away": 1
         },
         "fulltime": {
           "home": 2,
@@ -505,6 +449,62 @@
           "away": 1
         },
         "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560666,
+        "date": "2026-12-02T23:45:00+03:30",
+        "timestamp": 1796242500,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 13
+      },
+      "teams": {
+        "home": {
+          "id": 58,
+          "name": "Aston Villa FC",
+          "logo": "https://crests.football-data.org/58.png",
+          "winner": true
+        },
+        "away": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     }

@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-08T01:17:09.849525+03:30",
+  "fetched_at": "2026-12-08T04:19:27.715293+03:30",
   "results": [
     {
       "fixture": {
@@ -96,62 +96,6 @@
           "id": 10233,
           "name": "Sabah FK",
           "logo": "https://crests.football-data.org/10233.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 575420,
-        "date": "2026-12-08T23:30:00+03:30",
-        "timestamp": 1796760000,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 66,
-          "name": "Manchester United FC",
-          "logo": "https://crests.football-data.org/66.png",
-          "winner": false
-        },
-        "away": {
-          "id": 721,
-          "name": "RB Leipzig",
-          "logo": "https://crests.football-data.org/721.png",
           "winner": false
         }
       },
@@ -286,7 +230,7 @@
     },
     {
       "fixture": {
-        "id": 575419,
+        "id": 575420,
         "date": "2026-12-08T23:30:00+03:30",
         "timestamp": 1796760000,
         "timezone": "Asia/Tehran",
@@ -311,71 +255,15 @@
       },
       "teams": {
         "home": {
-          "id": 100,
-          "name": "AS Roma",
-          "logo": "https://crests.football-data.org/100.png",
+          "id": 66,
+          "name": "Manchester United FC",
+          "logo": "https://crests.football-data.org/66.png",
           "winner": false
         },
         "away": {
-          "id": 498,
-          "name": "Sporting Clube de Portugal",
-          "logo": "https://crests.football-data.org/498.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 575415,
-        "date": "2026-12-08T23:30:00+03:30",
-        "timestamp": 1796760000,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 81,
-          "name": "FC Barcelona",
-          "logo": "https://crests.football-data.org/81.png",
-          "winner": false
-        },
-        "away": {
-          "id": 65,
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png",
+          "id": 721,
+          "name": "RB Leipzig",
+          "logo": "https://crests.football-data.org/721.png",
           "winner": false
         }
       },
@@ -488,6 +376,118 @@
           "id": 930,
           "name": "SK Slavia Praha",
           "logo": "https://crests.football-data.org/930.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575419,
+        "date": "2026-12-08T23:30:00+03:30",
+        "timestamp": 1796760000,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 100,
+          "name": "AS Roma",
+          "logo": "https://crests.football-data.org/100.png",
+          "winner": false
+        },
+        "away": {
+          "id": 498,
+          "name": "Sporting Clube de Portugal",
+          "logo": "https://crests.football-data.org/498.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575415,
+        "date": "2026-12-08T23:30:00+03:30",
+        "timestamp": 1796760000,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 81,
+          "name": "FC Barcelona",
+          "logo": "https://crests.football-data.org/81.png",
+          "winner": false
+        },
+        "away": {
+          "id": 65,
+          "name": "Manchester City FC",
+          "logo": "https://crests.football-data.org/65.png",
           "winner": false
         }
       },

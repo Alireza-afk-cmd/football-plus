@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-08T01:17:09.849525+03:30",
+  "fetched_at": "2026-12-08T04:19:27.715293+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -34,7 +34,7 @@
           "id": 454,
           "name": "Venezia FC",
           "logo": "https://crests.football-data.org/454.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 471,
@@ -44,19 +44,19 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -71,8 +71,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -90,7 +90,7 @@
           "id": 99,
           "name": "ACF Fiorentina",
           "logo": "https://crests.football-data.org/99.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 104,
@@ -100,19 +100,19 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -127,8 +127,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -146,7 +146,7 @@
           "id": 559,
           "name": "Sevilla FC",
           "logo": "https://crests.football-data.org/559.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 84,
@@ -156,19 +156,19 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 6,
+        "away": 1
       },
       "score": {
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 6,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     }
