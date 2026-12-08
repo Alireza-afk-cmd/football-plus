@@ -48,7 +48,9 @@ jobs:
           # football-data.org returns matches in UTC. Query a wider UTC date
           # range, then assign each match to its Tehran calendar date.
           query_from = first_day - timedelta(days=1)
-          query_to = last_day
+          # dateTo is exclusive at 00:00 UTC; include the full UTC day
+          # corresponding to the final Tehran date in our output window.
+          query_to = last_day + timedelta(days=1)
 
           params = urllib.parse.urlencode({
               "dateFrom": query_from.isoformat(),
@@ -92,15 +94,14 @@ jobs:
           status_map = {
               "SCHEDULED": "NS",
               "TIMED": "NS",
-              "IN_PLAY": "1H",
+              "IN_PLAY": "LIVE",
               "PAUSED": "HT",
-              "FINISHED": "FT",
+              "EXTRA_TIME": "ET",
+              "PENALTY_SHOOTOUT": "P",
               "POSTPONED": "PST",
               "SUSPENDED": "SUSP",
               "CANCELLED": "CANC",
               "AWARDED": "AWD",
-              "ET": "ET",
-              "PEN": "PEN",
           }
 
           grouped = {
@@ -128,10 +129,24 @@ jobs:
               home = match.get("homeTeam") or {}
               away = match.get("awayTeam") or {}
               score = match.get("score") or {}
+              # In football-data.org, fullTime is also the running score.
+              # At the final whistle it includes extra time and, where played,
+              # the penalty shootout score. duration identifies the final phase.
               full_time = score.get("fullTime") or {}
               half_time = score.get("halfTime") or {}
+              regular_time = score.get("regularTime") or {}
+              extra_time = score.get("extraTime") or {}
+              penalties = score.get("penalties") or {}
+              duration = score.get("duration", "REGULAR")
               status = match.get("status", "SCHEDULED")
-              short_status = status_map.get(status, status[:3])
+              if status == "FINISHED":
+                  short_status = {
+                      "REGULAR": "FT",
+                      "EXTRA_TIME": "AET",
+                      "PENALTY_SHOOTOUT": "PEN",
+                  }.get(duration, "FT")
+              else:
+                  short_status = status_map.get(status, status[:3])
 
               # Keep a familiar fixture/league/teams/goals structure so the
               # existing Football Plus match cards can be adapted with minimal
@@ -151,6 +166,7 @@ jobs:
                   },
                   "league": {
                       "id": competition.get("id"),
+                      "code": code,
                       "name": competition.get("name"),
                       "country": (match.get("area") or {}).get("name"),
                       "logo": competition.get("emblem"),
@@ -177,9 +193,22 @@ jobs:
                       "away": full_time.get("away")
                   },
                   "score": {
+                      "duration": duration,
                       "halftime": {
                           "home": half_time.get("home"),
                           "away": half_time.get("away")
+                      },
+                      "regularTime": {
+                          "home": regular_time.get("home"),
+                          "away": regular_time.get("away")
+                      },
+                      "extraTime": {
+                          "home": extra_time.get("home"),
+                          "away": extra_time.get("away")
+                      },
+                      "penalties": {
+                          "home": penalties.get("home"),
+                          "away": penalties.get("away")
                       },
                       "fulltime": {
                           "home": full_time.get("home"),
