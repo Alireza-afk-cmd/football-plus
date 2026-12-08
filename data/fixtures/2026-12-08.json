@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-08T13:27:40.022511+03:30",
+  "fetched_at": "2026-12-08T16:28:42.249981+03:30",
   "results": [
     {
       "fixture": {
@@ -22,6 +22,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -48,7 +49,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -78,6 +92,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -104,7 +119,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -134,6 +162,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -160,7 +189,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -190,6 +232,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -216,7 +259,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -246,6 +302,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -272,7 +329,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -302,6 +372,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -328,7 +399,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -358,6 +442,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -384,7 +469,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -414,6 +512,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -440,7 +539,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },
@@ -470,6 +582,7 @@
       },
       "league": {
         "id": 2001,
+        "code": "CL",
         "name": "UEFA Champions League",
         "country": "Europe",
         "logo": "https://crests.football-data.org/CL.png",
@@ -496,7 +609,20 @@
         "away": null
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
           "home": null,
           "away": null
         },

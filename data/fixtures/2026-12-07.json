@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-08T13:27:40.022511+03:30",
+  "fetched_at": "2026-12-08T16:28:42.249981+03:30",
   "results": [
     {
       "fixture": {
@@ -22,6 +22,7 @@
       },
       "league": {
         "id": 2019,
+        "code": "SA",
         "name": "Serie A",
         "country": "Italy",
         "logo": "https://crests.football-data.org/c111.png",
@@ -48,9 +49,22 @@
         "away": 1
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
           "home": 0,
           "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
         },
         "fulltime": {
           "home": 2,
@@ -78,6 +92,7 @@
       },
       "league": {
         "id": 2019,
+        "code": "SA",
         "name": "Serie A",
         "country": "Italy",
         "logo": "https://crests.football-data.org/c111.png",
@@ -104,9 +119,22 @@
         "away": 1
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
           "home": 2,
           "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
         },
         "fulltime": {
           "home": 3,
@@ -134,6 +162,7 @@
       },
       "league": {
         "id": 2014,
+        "code": "PD",
         "name": "Primera Division",
         "country": "Spain",
         "logo": "https://crests.football-data.org/laliga.png",
@@ -160,9 +189,22 @@
         "away": 1
       },
       "score": {
+        "duration": "REGULAR",
         "halftime": {
           "home": 2,
           "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
         },
         "fulltime": {
           "home": 6,
