@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-08T19:21:59.030485+03:30",
+  "fetched_at": "2026-12-08T22:16:49.371031+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -35,7 +35,7 @@
           "id": 94,
           "name": "Villarreal CF",
           "logo": "https://crests.football-data.org/94.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 10233,
@@ -45,14 +45,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -79,6 +79,76 @@
         "id": 575414,
         "date": "2026-12-08T21:15:00+03:30",
         "timestamp": 1796751900,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "IN_PLAY",
+          "short": "LIVE",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 5720,
+          "name": "Viking FK",
+          "logo": "https://crests.football-data.org/5720.png",
+          "winner": true
+        },
+        "away": {
+          "id": 675,
+          "name": "Feyenoord Rotterdam",
+          "logo": "https://crests.football-data.org/675.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575419,
+        "date": "2026-12-08T23:30:00+03:30",
+        "timestamp": 1796760000,
         "timezone": "Asia/Tehran",
         "venue": {
           "name": null,
@@ -102,15 +172,15 @@
       },
       "teams": {
         "home": {
-          "id": 5720,
-          "name": "Viking FK",
-          "logo": "https://crests.football-data.org/5720.png",
+          "id": 100,
+          "name": "AS Roma",
+          "logo": "https://crests.football-data.org/100.png",
           "winner": false
         },
         "away": {
-          "id": 675,
-          "name": "Feyenoord Rotterdam",
-          "logo": "https://crests.football-data.org/675.png",
+          "id": 498,
+          "name": "Sporting Clube de Portugal",
+          "logo": "https://crests.football-data.org/498.png",
           "winner": false
         }
       },
@@ -356,7 +426,7 @@
     },
     {
       "fixture": {
-        "id": 575419,
+        "id": 575418,
         "date": "2026-12-08T23:30:00+03:30",
         "timestamp": 1796760000,
         "timezone": "Asia/Tehran",
@@ -382,15 +452,15 @@
       },
       "teams": {
         "home": {
-          "id": 100,
-          "name": "AS Roma",
-          "logo": "https://crests.football-data.org/100.png",
+          "id": 113,
+          "name": "SSC Napoli",
+          "logo": "https://crests.football-data.org/113.png",
           "winner": false
         },
         "away": {
-          "id": 498,
-          "name": "Sporting Clube de Portugal",
-          "logo": "https://crests.football-data.org/498.png",
+          "id": 851,
+          "name": "Club Brugge KV",
+          "logo": "https://crests.football-data.org/851.png",
           "winner": false
         }
       },
@@ -531,76 +601,6 @@
           "id": 524,
           "name": "Paris Saint-Germain FC",
           "logo": "https://crests.football-data.org/524.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 575418,
-        "date": "2026-12-08T23:30:00+03:30",
-        "timestamp": 1796760000,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 113,
-          "name": "SSC Napoli",
-          "logo": "https://crests.football-data.org/113.png",
-          "winner": false
-        },
-        "away": {
-          "id": 851,
-          "name": "Club Brugge KV",
-          "logo": "https://crests.football-data.org/851.png",
           "winner": false
         }
       },
