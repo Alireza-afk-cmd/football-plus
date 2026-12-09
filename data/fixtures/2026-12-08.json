@@ -2,78 +2,8 @@
   "date": "2026-12-08",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-09T14:04:01.771931+03:30",
+  "fetched_at": "2026-12-09T16:45:19.853168+03:30",
   "results": [
-    {
-      "fixture": {
-        "id": 575413,
-        "date": "2026-12-08T21:15:00+03:30",
-        "timestamp": 1796751900,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 94,
-          "name": "Villarreal CF",
-          "logo": "https://crests.football-data.org/94.png",
-          "winner": true
-        },
-        "away": {
-          "id": 10233,
-          "name": "Sabah FK",
-          "logo": "https://crests.football-data.org/10233.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 2
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 2,
-          "away": 1
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 4,
-          "away": 2
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
     {
       "fixture": {
         "id": 575414,
@@ -146,7 +76,77 @@
     },
     {
       "fixture": {
-        "id": 575421,
+        "id": 575413,
+        "date": "2026-12-08T21:15:00+03:30",
+        "timestamp": 1796751900,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 94,
+          "name": "Villarreal CF",
+          "logo": "https://crests.football-data.org/94.png",
+          "winner": true
+        },
+        "away": {
+          "id": 10233,
+          "name": "Sabah FK",
+          "logo": "https://crests.football-data.org/10233.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 4,
+        "away": 2
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 2,
+          "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 2
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575418,
         "date": "2026-12-08T23:30:00+03:30",
         "timestamp": 1796760000,
         "timezone": "Asia/Tehran",
@@ -172,21 +172,21 @@
       },
       "teams": {
         "home": {
-          "id": 1899,
-          "name": "PAE AEK",
-          "logo": "https://crests.football-data.org/1899.png",
-          "winner": false
+          "id": 113,
+          "name": "SSC Napoli",
+          "logo": "https://crests.football-data.org/113.png",
+          "winner": true
         },
         "away": {
-          "id": 610,
-          "name": "Galatasaray SK",
-          "logo": "https://crests.football-data.org/610.png",
+          "id": 851,
+          "name": "Club Brugge KV",
+          "logo": "https://crests.football-data.org/851.png",
           "winner": false
         }
       },
       "goals": {
-        "home": 3,
-        "away": 3
+        "home": 2,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
@@ -207,8 +207,148 @@
           "away": null
         },
         "fulltime": {
-          "home": 3,
-          "away": 3
+          "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575420,
+        "date": "2026-12-08T23:30:00+03:30",
+        "timestamp": 1796760000,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 66,
+          "name": "Manchester United FC",
+          "logo": "https://crests.football-data.org/66.png",
+          "winner": false
+        },
+        "away": {
+          "id": 721,
+          "name": "RB Leipzig",
+          "logo": "https://crests.football-data.org/721.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575416,
+        "date": "2026-12-08T23:30:00+03:30",
+        "timestamp": 1796760000,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 58,
+          "name": "Aston Villa FC",
+          "logo": "https://crests.football-data.org/58.png",
+          "winner": false
+        },
+        "away": {
+          "id": 524,
+          "name": "Paris Saint-Germain FC",
+          "logo": "https://crests.football-data.org/524.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
         },
         "winner": "DRAW"
       },
@@ -426,7 +566,7 @@
     },
     {
       "fixture": {
-        "id": 575416,
+        "id": 575421,
         "date": "2026-12-08T23:30:00+03:30",
         "timestamp": 1796760000,
         "timezone": "Asia/Tehran",
@@ -452,91 +592,21 @@
       },
       "teams": {
         "home": {
-          "id": 58,
-          "name": "Aston Villa FC",
-          "logo": "https://crests.football-data.org/58.png",
+          "id": 1899,
+          "name": "PAE AEK",
+          "logo": "https://crests.football-data.org/1899.png",
           "winner": false
         },
         "away": {
-          "id": 524,
-          "name": "Paris Saint-Germain FC",
-          "logo": "https://crests.football-data.org/524.png",
+          "id": 610,
+          "name": "Galatasaray SK",
+          "logo": "https://crests.football-data.org/610.png",
           "winner": false
         }
       },
       "goals": {
-        "home": 1,
-        "away": 1
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 1
-        },
-        "winner": "DRAW"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 575418,
-        "date": "2026-12-08T23:30:00+03:30",
-        "timestamp": 1796760000,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 113,
-          "name": "SSC Napoli",
-          "logo": "https://crests.football-data.org/113.png",
-          "winner": true
-        },
-        "away": {
-          "id": 851,
-          "name": "Club Brugge KV",
-          "logo": "https://crests.football-data.org/851.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
+        "home": 3,
+        "away": 3
       },
       "score": {
         "duration": "REGULAR",
@@ -557,78 +627,8 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 575420,
-        "date": "2026-12-08T23:30:00+03:30",
-        "timestamp": 1796760000,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 66,
-          "name": "Manchester United FC",
-          "logo": "https://crests.football-data.org/66.png",
-          "winner": false
-        },
-        "away": {
-          "id": 721,
-          "name": "RB Leipzig",
-          "logo": "https://crests.football-data.org/721.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 1
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 1
+          "home": 3,
+          "away": 3
         },
         "winner": "DRAW"
       },
