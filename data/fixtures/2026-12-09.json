@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-09T07:43:47.639113+03:30",
+  "fetched_at": "2026-12-09T10:58:45.935055+03:30",
   "results": [
     {
       "fixture": {
@@ -216,146 +216,6 @@
     },
     {
       "fixture": {
-        "id": 575315,
-        "date": "2026-12-09T23:30:00+03:30",
-        "timestamp": 1796846400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 546,
-          "name": "Racing Club de Lens",
-          "logo": "https://crests.football-data.org/546.png",
-          "winner": false
-        },
-        "away": {
-          "id": 5721,
-          "name": "FK Bodø/Glimt",
-          "logo": "https://crests.football-data.org/5721.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 575280,
-        "date": "2026-12-09T23:30:00+03:30",
-        "timestamp": 1796846400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 57,
-          "name": "Arsenal FC",
-          "logo": "https://crests.football-data.org/57.png",
-          "winner": false
-        },
-        "away": {
-          "id": 86,
-          "name": "Real Madrid CF",
-          "logo": "https://crests.football-data.org/86.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 575322,
         "date": "2026-12-09T23:30:00+03:30",
         "timestamp": 1796846400,
@@ -496,7 +356,7 @@
     },
     {
       "fixture": {
-        "id": 575317,
+        "id": 575315,
         "date": "2026-12-09T23:30:00+03:30",
         "timestamp": 1796846400,
         "timezone": "Asia/Tehran",
@@ -522,15 +382,85 @@
       },
       "teams": {
         "home": {
-          "id": 2016,
-          "name": "LASK Linz",
-          "logo": "https://crests.football-data.org/2016.png",
+          "id": 546,
+          "name": "Racing Club de Lens",
+          "logo": "https://crests.football-data.org/546.png",
           "winner": false
         },
         "away": {
-          "id": 613,
-          "name": "Fenerbahçe SK",
-          "logo": "https://crests.football-data.org/613.png",
+          "id": 5721,
+          "name": "FK Bodø/Glimt",
+          "logo": "https://crests.football-data.org/5721.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575280,
+        "date": "2026-12-09T23:30:00+03:30",
+        "timestamp": 1796846400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 57,
+          "name": "Arsenal FC",
+          "logo": "https://crests.football-data.org/57.png",
+          "winner": false
+        },
+        "away": {
+          "id": 86,
+          "name": "Real Madrid CF",
+          "logo": "https://crests.football-data.org/86.png",
           "winner": false
         }
       },
@@ -671,6 +601,76 @@
           "id": 503,
           "name": "FC Porto",
           "logo": "https://crests.football-data.org/503.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575317,
+        "date": "2026-12-09T23:30:00+03:30",
+        "timestamp": 1796846400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 2016,
+          "name": "LASK Linz",
+          "logo": "https://crests.football-data.org/2016.png",
+          "winner": false
+        },
+        "away": {
+          "id": 613,
+          "name": "Fenerbahçe SK",
+          "logo": "https://crests.football-data.org/613.png",
           "winner": false
         }
       },
