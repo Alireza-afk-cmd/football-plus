@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-10T01:27:13.229281+03:30",
+  "fetched_at": "2026-12-10T04:40:11.870484+03:30",
   "results": [
     {
       "fixture": {
@@ -295,8 +295,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -365,8 +365,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -435,8 +435,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -575,8 +575,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -595,7 +595,7 @@
           "id": 4,
           "name": "Borussia Dortmund",
           "logo": "https://crests.football-data.org/4.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 108,
@@ -605,7 +605,7 @@
         }
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 1
       },
       "score": {
@@ -627,10 +627,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 1,
+          "home": 2,
           "away": 1
         },
-        "winner": "DRAW"
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -645,8 +645,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
