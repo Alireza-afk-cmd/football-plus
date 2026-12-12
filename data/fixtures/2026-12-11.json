@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-12T01:24:52.624121+03:30",
+  "fetched_at": "2026-12-12T04:34:03.732539+03:30",
   "results": [
     {
       "fixture": {
@@ -225,8 +225,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
