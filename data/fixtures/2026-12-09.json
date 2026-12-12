@@ -2,78 +2,8 @@
   "date": "2026-12-09",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-12T10:38:51.187120+03:30",
+  "fetched_at": "2026-12-12T13:36:49.976441+03:30",
   "results": [
-    {
-      "fixture": {
-        "id": 575423,
-        "date": "2026-12-09T21:15:00+03:30",
-        "timestamp": 1796838300,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 7509,
-          "name": "ŠK Slovan Bratislava",
-          "logo": "https://crests.football-data.org/7509.png",
-          "winner": false
-        },
-        "away": {
-          "id": 1887,
-          "name": "FK Shakhtar Donetsk",
-          "logo": "https://crests.football-data.org/1887.png",
-          "winner": true
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 3
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 0,
-          "away": 3
-        },
-        "winner": "AWAY_TEAM"
-      },
-      "source": "football-data.org"
-    },
     {
       "fixture": {
         "id": 575422,
@@ -141,6 +71,76 @@
           "away": 0
         },
         "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575423,
+        "date": "2026-12-09T21:15:00+03:30",
+        "timestamp": 1796838300,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "logo": "https://crests.football-data.org/7509.png",
+          "winner": false
+        },
+        "away": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "logo": "https://crests.football-data.org/1887.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 3
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 3
+        },
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -216,7 +216,7 @@
     },
     {
       "fixture": {
-        "id": 575295,
+        "id": 575280,
         "date": "2026-12-09T23:30:00+03:30",
         "timestamp": 1796846400,
         "timezone": "Asia/Tehran",
@@ -242,97 +242,27 @@
       },
       "teams": {
         "home": {
-          "id": 64,
-          "name": "Liverpool FC",
-          "logo": "https://crests.football-data.org/64.png",
+          "id": 57,
+          "name": "Arsenal FC",
+          "logo": "https://crests.football-data.org/57.png",
           "winner": false
         },
         "away": {
-          "id": 503,
-          "name": "FC Porto",
-          "logo": "https://crests.football-data.org/503.png",
+          "id": 86,
+          "name": "Real Madrid CF",
+          "logo": "https://crests.football-data.org/86.png",
           "winner": true
         }
       },
       "goals": {
-        "home": 1,
-        "away": 2
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 2
-        },
-        "winner": "AWAY_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 575317,
-        "date": "2026-12-09T23:30:00+03:30",
-        "timestamp": 1796846400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 2016,
-          "name": "LASK Linz",
-          "logo": "https://crests.football-data.org/2016.png",
-          "winner": false
-        },
-        "away": {
-          "id": 613,
-          "name": "Fenerbahçe SK",
-          "logo": "https://crests.football-data.org/613.png",
-          "winner": false
-        }
-      },
-      "goals": {
         "home": 2,
-        "away": 2
+        "away": 4
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 1
+          "home": 2,
+          "away": 4
         },
         "regularTime": {
           "home": null,
@@ -348,15 +278,15 @@
         },
         "fulltime": {
           "home": 2,
-          "away": 2
+          "away": 4
         },
-        "winner": "DRAW"
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
     {
       "fixture": {
-        "id": 575286,
+        "id": 575322,
         "date": "2026-12-09T23:30:00+03:30",
         "timestamp": 1796846400,
         "timezone": "Asia/Tehran",
@@ -382,20 +312,20 @@
       },
       "teams": {
         "home": {
-          "id": 4,
-          "name": "Borussia Dortmund",
-          "logo": "https://crests.football-data.org/4.png",
-          "winner": true
+          "id": 10,
+          "name": "VfB Stuttgart",
+          "logo": "https://crests.football-data.org/10.png",
+          "winner": false
         },
         "away": {
-          "id": 108,
-          "name": "FC Internazionale Milano",
-          "logo": "https://crests.football-data.org/108.png",
-          "winner": false
+          "id": 521,
+          "name": "Lille OSC",
+          "logo": "https://crests.football-data.org/521.png",
+          "winner": true
         }
       },
       "goals": {
-        "home": 2,
+        "home": 0,
         "away": 1
       },
       "score": {
@@ -417,10 +347,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
+          "home": 0,
           "away": 1
         },
-        "winner": "HOME_TEAM"
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -566,7 +496,7 @@
     },
     {
       "fixture": {
-        "id": 575280,
+        "id": 575317,
         "date": "2026-12-09T23:30:00+03:30",
         "timestamp": 1796846400,
         "timezone": "Asia/Tehran",
@@ -592,27 +522,27 @@
       },
       "teams": {
         "home": {
-          "id": 57,
-          "name": "Arsenal FC",
-          "logo": "https://crests.football-data.org/57.png",
+          "id": 2016,
+          "name": "LASK Linz",
+          "logo": "https://crests.football-data.org/2016.png",
           "winner": false
         },
         "away": {
-          "id": 86,
-          "name": "Real Madrid CF",
-          "logo": "https://crests.football-data.org/86.png",
-          "winner": true
+          "id": 613,
+          "name": "Fenerbahçe SK",
+          "logo": "https://crests.football-data.org/613.png",
+          "winner": false
         }
       },
       "goals": {
         "home": 2,
-        "away": 4
+        "away": 2
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 2,
-          "away": 4
+          "home": 0,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -628,15 +558,15 @@
         },
         "fulltime": {
           "home": 2,
-          "away": 4
+          "away": 2
         },
-        "winner": "AWAY_TEAM"
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
     {
       "fixture": {
-        "id": 575322,
+        "id": 575286,
         "date": "2026-12-09T23:30:00+03:30",
         "timestamp": 1796846400,
         "timezone": "Asia/Tehran",
@@ -662,20 +592,20 @@
       },
       "teams": {
         "home": {
-          "id": 10,
-          "name": "VfB Stuttgart",
-          "logo": "https://crests.football-data.org/10.png",
-          "winner": false
+          "id": 4,
+          "name": "Borussia Dortmund",
+          "logo": "https://crests.football-data.org/4.png",
+          "winner": true
         },
         "away": {
-          "id": 521,
-          "name": "Lille OSC",
-          "logo": "https://crests.football-data.org/521.png",
-          "winner": true
+          "id": 108,
+          "name": "FC Internazionale Milano",
+          "logo": "https://crests.football-data.org/108.png",
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 1
       },
       "score": {
@@ -697,8 +627,78 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
+          "home": 2,
           "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575295,
+        "date": "2026-12-09T23:30:00+03:30",
+        "timestamp": 1796846400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 64,
+          "name": "Liverpool FC",
+          "logo": "https://crests.football-data.org/64.png",
+          "winner": false
+        },
+        "away": {
+          "id": 503,
+          "name": "FC Porto",
+          "logo": "https://crests.football-data.org/503.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 2
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
         },
         "winner": "AWAY_TEAM"
       },
