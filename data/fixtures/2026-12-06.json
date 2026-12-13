@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-13T19:24:19.402797+03:30",
+  "fetched_at": "2026-12-13T22:25:08.485773+03:30",
   "results": [
     {
       "fixture": {
@@ -146,6 +146,76 @@
     },
     {
       "fixture": {
+        "id": 560681,
+        "date": "2026-12-06T17:30:00+03:30",
+        "timestamp": 1796565600,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png",
+          "winner": false
+        },
+        "away": {
+          "id": 63,
+          "name": "Fulham FC",
+          "logo": "https://crests.football-data.org/63.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 2
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 2
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
         "id": 560675,
         "date": "2026-12-06T17:30:00+03:30",
         "timestamp": 1796565600,
@@ -216,7 +286,7 @@
     },
     {
       "fixture": {
-        "id": 560681,
+        "id": 558504,
         "date": "2026-12-06T17:30:00+03:30",
         "timestamp": 1796565600,
         "timezone": "Asia/Tehran",
@@ -231,26 +301,26 @@
         }
       },
       "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
+        "id": 2019,
+        "code": "SA",
+        "name": "Serie A",
+        "country": "Italy",
+        "logo": "https://crests.football-data.org/c111.png",
+        "flag": "https://crests.football-data.org/784.svg",
         "season": "2026",
         "round": 14
       },
       "teams": {
         "home": {
-          "id": 62,
-          "name": "Everton FC",
-          "logo": "https://crests.football-data.org/62.png",
+          "id": 110,
+          "name": "SS Lazio",
+          "logo": "https://crests.football-data.org/110.png",
           "winner": false
         },
         "away": {
-          "id": 63,
-          "name": "Fulham FC",
-          "logo": "https://crests.football-data.org/63.png",
+          "id": 102,
+          "name": "Atalanta BC",
+          "logo": "https://crests.football-data.org/102.png",
           "winner": false
         }
       },
@@ -262,7 +332,7 @@
         "duration": "REGULAR",
         "halftime": {
           "home": 1,
-          "away": 1
+          "away": 2
         },
         "regularTime": {
           "home": null,
@@ -351,76 +421,6 @@
           "away": 2
         },
         "winner": "AWAY_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 558504,
-        "date": "2026-12-06T17:30:00+03:30",
-        "timestamp": 1796565600,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2019,
-        "code": "SA",
-        "name": "Serie A",
-        "country": "Italy",
-        "logo": "https://crests.football-data.org/c111.png",
-        "flag": "https://crests.football-data.org/784.svg",
-        "season": "2026",
-        "round": 14
-      },
-      "teams": {
-        "home": {
-          "id": 110,
-          "name": "SS Lazio",
-          "logo": "https://crests.football-data.org/110.png",
-          "winner": false
-        },
-        "away": {
-          "id": 102,
-          "name": "Atalanta BC",
-          "logo": "https://crests.football-data.org/102.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 2
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 2
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 2
-        },
-        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
