@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-14T19:57:03.161098+03:30",
+  "fetched_at": "2026-12-14T22:39:47.937488+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -35,7 +35,7 @@
           "id": 102,
           "name": "Atalanta BC",
           "logo": "https://crests.football-data.org/102.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 107,
@@ -45,14 +45,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
