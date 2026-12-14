@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-14T04:35:01.099218+03:30",
+  "fetched_at": "2026-12-14T08:08:57.519207+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -35,7 +35,7 @@
           "id": 110,
           "name": "SS Lazio",
           "logo": "https://crests.football-data.org/110.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 100,
@@ -45,14 +45,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -85,8 +85,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -115,14 +115,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "regularTime": {
           "home": null,
@@ -137,80 +137,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560688,
-        "date": "2026-12-13T17:30:00+03:30",
-        "timestamp": 1797170400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 15
-      },
-      "teams": {
-        "home": {
-          "id": 57,
-          "name": "Arsenal FC",
-          "logo": "https://crests.football-data.org/57.png",
-          "winner": false
-        },
-        "away": {
-          "id": 1044,
-          "name": "AFC Bournemouth",
-          "logo": "https://crests.football-data.org/bournemouth.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
@@ -225,8 +155,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -245,7 +175,7 @@
           "id": 525,
           "name": "FC Lorient",
           "logo": "https://crests.football-data.org/525.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 521,
@@ -255,14 +185,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -277,10 +207,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -295,8 +225,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -325,14 +255,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -347,10 +277,150 @@
           "away": null
         },
         "fulltime": {
+          "home": 2,
+          "away": 2
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560688,
+        "date": "2026-12-13T17:30:00+03:30",
+        "timestamp": 1797170400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 15
+      },
+      "teams": {
+        "home": {
+          "id": 57,
+          "name": "Arsenal FC",
+          "logo": "https://crests.football-data.org/57.png",
+          "winner": true
+        },
+        "away": {
+          "id": 1044,
+          "name": "AFC Bournemouth",
+          "logo": "https://crests.football-data.org/bournemouth.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 4,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 1
+        },
+        "regularTime": {
           "home": null,
           "away": null
         },
-        "winner": null
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560685,
+        "date": "2026-12-13T17:30:00+03:30",
+        "timestamp": 1797170400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 15
+      },
+      "teams": {
+        "home": {
+          "id": 397,
+          "name": "Brighton & Hove Albion FC",
+          "logo": "https://crests.football-data.org/397.png",
+          "winner": true
+        },
+        "away": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -365,8 +435,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -395,14 +465,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 3
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "regularTime": {
           "home": null,
@@ -417,80 +487,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 3
         },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560685,
-        "date": "2026-12-13T17:30:00+03:30",
-        "timestamp": 1797170400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 15
-      },
-      "teams": {
-        "home": {
-          "id": 397,
-          "name": "Brighton & Hove Albion FC",
-          "logo": "https://crests.football-data.org/397.png",
-          "winner": false
-        },
-        "away": {
-          "id": 62,
-          "name": "Everton FC",
-          "logo": "https://crests.football-data.org/62.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
@@ -505,8 +505,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -531,18 +531,18 @@
           "id": 17,
           "name": "SC Freiburg",
           "logo": "https://crests.football-data.org/17.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 4
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "regularTime": {
           "home": null,
@@ -557,10 +557,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 4
         },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -575,8 +575,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -605,14 +605,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -627,10 +627,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
-        "winner": null
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
@@ -645,8 +645,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -665,7 +665,7 @@
           "id": 529,
           "name": "Stade Rennais FC 1901",
           "logo": "https://crests.football-data.org/529.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 548,
@@ -675,14 +675,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 2
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -697,10 +697,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 2
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -715,8 +715,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -735,7 +735,7 @@
           "id": 2,
           "name": "TSG 1899 Hoffenheim",
           "logo": "https://crests.football-data.org/2.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 5,
@@ -745,14 +745,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -767,10 +767,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -785,8 +785,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -811,18 +811,18 @@
           "id": 58,
           "name": "Aston Villa FC",
           "logo": "https://crests.football-data.org/58.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 6
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "regularTime": {
           "home": null,
@@ -837,10 +837,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 6
         },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -855,8 +855,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -875,7 +875,7 @@
           "id": 112,
           "name": "Parma Calcio 1913",
           "logo": "https://crests.football-data.org/112.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 99,
@@ -885,14 +885,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -907,10 +907,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -925,8 +925,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -945,7 +945,7 @@
           "id": 92,
           "name": "Real Sociedad de Fútbol",
           "logo": "https://crests.football-data.org/92.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 82,
@@ -955,14 +955,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -977,10 +977,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -995,8 +995,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -1021,18 +1021,18 @@
           "id": 3,
           "name": "Bayer 04 Leverkusen",
           "logo": "https://crests.football-data.org/3.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -1047,10 +1047,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -1065,8 +1065,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -1085,7 +1085,7 @@
           "id": 354,
           "name": "Crystal Palace FC",
           "logo": "https://crests.football-data.org/354.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 66,
@@ -1095,14 +1095,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -1117,80 +1117,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 559594,
-        "date": "2026-12-13T23:15:00+03:30",
-        "timestamp": 1797191100,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2015,
-        "code": "FL1",
-        "name": "Ligue 1",
-        "country": "France",
-        "logo": "https://crests.football-data.org/FL1.png",
-        "flag": "https://crests.football-data.org/773.svg",
-        "season": "2026",
-        "round": 14
-      },
-      "teams": {
-        "home": {
-          "id": 523,
-          "name": "Olympique Lyonnais",
-          "logo": "https://crests.football-data.org/523.png",
-          "winner": false
-        },
-        "away": {
-          "id": 516,
-          "name": "Olympique de Marseille",
-          "logo": "https://crests.football-data.org/516.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -1205,8 +1135,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -1235,14 +1165,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -1257,10 +1187,80 @@
           "away": null
         },
         "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 559594,
+        "date": "2026-12-13T23:15:00+03:30",
+        "timestamp": 1797191100,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2015,
+        "code": "FL1",
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "https://crests.football-data.org/FL1.png",
+        "flag": "https://crests.football-data.org/773.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 523,
+          "name": "Olympique Lyonnais",
+          "logo": "https://crests.football-data.org/523.png",
+          "winner": false
+        },
+        "away": {
+          "id": 516,
+          "name": "Olympique de Marseille",
+          "logo": "https://crests.football-data.org/516.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 2
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 2
+        },
+        "regularTime": {
           "home": null,
           "away": null
         },
-        "winner": null
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 2
+        },
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -1275,8 +1275,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -1295,7 +1295,7 @@
           "id": 86,
           "name": "Real Madrid CF",
           "logo": "https://crests.football-data.org/86.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 79,
@@ -1305,14 +1305,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 5,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -1327,10 +1327,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 5,
+          "away": 0
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     }
