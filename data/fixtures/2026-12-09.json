@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-16T16:06:24.963288+03:30",
+  "fetched_at": "2026-12-16T18:59:59.155350+03:30",
   "results": [
     {
       "fixture": {
@@ -426,76 +426,6 @@
     },
     {
       "fixture": {
-        "id": 575315,
-        "date": "2026-12-09T23:30:00+03:30",
-        "timestamp": 1796846400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2001,
-        "code": "CL",
-        "name": "UEFA Champions League",
-        "country": "Europe",
-        "logo": "https://crests.football-data.org/CL.png",
-        "flag": "https://crests.football-data.org/EUR.svg",
-        "season": "2026",
-        "round": 6
-      },
-      "teams": {
-        "home": {
-          "id": 546,
-          "name": "Racing Club de Lens",
-          "logo": "https://crests.football-data.org/546.png",
-          "winner": true
-        },
-        "away": {
-          "id": 5721,
-          "name": "FK Bodø/Glimt",
-          "logo": "https://crests.football-data.org/5721.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 0
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 2,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 4,
-          "away": 0
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 575280,
         "date": "2026-12-09T23:30:00+03:30",
         "timestamp": 1796846400,
@@ -701,6 +631,76 @@
           "away": 1
         },
         "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 575315,
+        "date": "2026-12-09T23:30:00+03:30",
+        "timestamp": 1796846400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": "2026",
+        "round": 6
+      },
+      "teams": {
+        "home": {
+          "id": 546,
+          "name": "Racing Club de Lens",
+          "logo": "https://crests.football-data.org/546.png",
+          "winner": true
+        },
+        "away": {
+          "id": 5721,
+          "name": "FK Bodø/Glimt",
+          "logo": "https://crests.football-data.org/5721.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 4,
+        "away": 0
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 2,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 0
+        },
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     }
