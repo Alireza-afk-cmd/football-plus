@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-18T18:58:52.568819+03:30",
+  "fetched_at": "2026-12-18T21:59:53.873617+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -41,18 +41,18 @@
           "id": 110,
           "name": "SS Lazio",
           "logo": "https://crests.football-data.org/110.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
