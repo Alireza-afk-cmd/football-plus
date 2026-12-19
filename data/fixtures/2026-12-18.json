@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-19T00:52:51.608251+03:30",
+  "fetched_at": "2026-12-19T03:59:25.456244+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -41,18 +41,18 @@
           "id": 110,
           "name": "SS Lazio",
           "logo": "https://crests.football-data.org/110.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 2,
-        "away": 6
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 6
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -85,8 +85,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -105,7 +105,7 @@
           "id": 5,
           "name": "FC Bayern München",
           "logo": "https://crests.football-data.org/5.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 12,
@@ -115,14 +115,14 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -137,10 +137,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 0
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -155,8 +155,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -181,18 +181,18 @@
           "id": 108,
           "name": "FC Internazionale Milano",
           "logo": "https://crests.football-data.org/108.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 1,
-        "away": 4
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 3
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -207,10 +207,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 4
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     }
