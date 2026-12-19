@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-19T15:56:15.490496+03:30",
+  "fetched_at": "2026-12-19T18:51:52.669733+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -41,18 +41,18 @@
           "id": 67,
           "name": "Newcastle United FC",
           "logo": "https://crests.football-data.org/67.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 4
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 4
         },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -85,8 +85,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -105,7 +105,7 @@
           "id": 559,
           "name": "Sevilla FC",
           "logo": "https://crests.football-data.org/559.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 5335,
@@ -115,14 +115,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -137,10 +137,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -155,8 +155,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -181,18 +181,18 @@
           "id": 112,
           "name": "Parma Calcio 1913",
           "logo": "https://crests.football-data.org/112.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -207,10 +207,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -225,8 +225,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -245,7 +245,7 @@
           "id": 15,
           "name": "1. FSV Mainz 05",
           "logo": "https://crests.football-data.org/15.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 1,
@@ -255,8 +255,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
@@ -277,10 +277,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -295,8 +295,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -325,8 +325,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
@@ -347,10 +347,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
-        "winner": null
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
@@ -365,8 +365,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -391,12 +391,12 @@
           "id": 29,
           "name": "SC Paderborn 07",
           "logo": "https://crests.football-data.org/29.png",
-          "winner": false
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
@@ -417,10 +417,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
-        "winner": null
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -435,8 +435,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -455,7 +455,7 @@
           "id": 3,
           "name": "Bayer 04 Leverkusen",
           "logo": "https://crests.football-data.org/3.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 19,
@@ -465,8 +465,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
@@ -487,150 +487,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560696,
-        "date": "2026-12-19T18:30:00+03:30",
-        "timestamp": 1797692400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 16
-      },
-      "teams": {
-        "home": {
-          "id": 65,
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png",
-          "winner": false
-        },
-        "away": {
-          "id": 322,
-          "name": "Hull City AFC",
-          "logo": "https://crests.football-data.org/322.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560692,
-        "date": "2026-12-19T18:30:00+03:30",
-        "timestamp": 1797692400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 16
-      },
-      "teams": {
-        "home": {
-          "id": 341,
-          "name": "Leeds United FC",
-          "logo": "https://crests.football-data.org/341.png",
-          "winner": false
-        },
-        "away": {
-          "id": 63,
-          "name": "Fulham FC",
-          "logo": "https://crests.football-data.org/63.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -645,8 +505,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -675,8 +535,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
@@ -697,10 +557,150 @@
           "away": null
         },
         "fulltime": {
+          "home": 0,
+          "away": 0
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560696,
+        "date": "2026-12-19T18:30:00+03:30",
+        "timestamp": 1797692400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "IN_PLAY",
+          "short": "LIVE",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 16
+      },
+      "teams": {
+        "home": {
+          "id": 65,
+          "name": "Manchester City FC",
+          "logo": "https://crests.football-data.org/65.png",
+          "winner": false
+        },
+        "away": {
+          "id": 322,
+          "name": "Hull City AFC",
+          "logo": "https://crests.football-data.org/322.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
           "home": null,
           "away": null
         },
-        "winner": null
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
+        "winner": "DRAW"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560692,
+        "date": "2026-12-19T18:30:00+03:30",
+        "timestamp": 1797692400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "IN_PLAY",
+          "short": "LIVE",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 16
+      },
+      "teams": {
+        "home": {
+          "id": 341,
+          "name": "Leeds United FC",
+          "logo": "https://crests.football-data.org/341.png",
+          "winner": false
+        },
+        "away": {
+          "id": 63,
+          "name": "Fulham FC",
+          "logo": "https://crests.football-data.org/63.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
@@ -715,8 +715,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "IN_PLAY",
+          "short": "LIVE",
           "elapsed": null
         }
       },
@@ -745,8 +745,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
@@ -767,10 +767,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
-        "winner": null
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     },
