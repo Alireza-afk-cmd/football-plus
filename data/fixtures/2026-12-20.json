@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-21T01:03:30.032302+03:30",
+  "fetched_at": "2026-12-21T04:09:18.686927+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -41,18 +41,18 @@
           "id": 103,
           "name": "Bologna FC 1909",
           "logo": "https://crests.football-data.org/103.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 1,
-        "away": 3
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 3
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -85,8 +85,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -105,7 +105,7 @@
           "id": 87,
           "name": "Rayo Vallecano de Madrid",
           "logo": "https://crests.football-data.org/87.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 84,
@@ -115,14 +115,14 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -137,10 +137,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 3,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -155,8 +155,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -181,18 +181,18 @@
           "id": 5911,
           "name": "AC Monza",
           "logo": "https://crests.football-data.org/5911.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 1,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -207,10 +207,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -225,8 +225,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -245,7 +245,7 @@
           "id": 351,
           "name": "Nottingham Forest FC",
           "logo": "https://crests.football-data.org/351.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 62,
@@ -255,14 +255,14 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -277,10 +277,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -295,8 +295,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -315,7 +315,7 @@
           "id": 586,
           "name": "Torino FC",
           "logo": "https://crests.football-data.org/586.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 104,
@@ -325,14 +325,14 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -347,10 +347,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -365,8 +365,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -395,14 +395,14 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -417,10 +417,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "DRAW"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -435,8 +435,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -455,7 +455,7 @@
           "id": 397,
           "name": "Brighton & Hove Albion FC",
           "logo": "https://crests.football-data.org/397.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 349,
@@ -465,14 +465,14 @@
         }
       },
       "goals": {
-        "home": 4,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -487,10 +487,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 4,
-          "away": 0
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -505,8 +505,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -525,7 +525,7 @@
           "id": 17,
           "name": "SC Freiburg",
           "logo": "https://crests.football-data.org/17.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 10,
@@ -535,14 +535,14 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -557,10 +557,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -575,8 +575,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -601,18 +601,18 @@
           "id": 78,
           "name": "Club Atlético de Madrid",
           "logo": "https://crests.football-data.org/78.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -627,10 +627,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -645,8 +645,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -671,18 +671,18 @@
           "id": 2,
           "name": "TSG 1899 Hoffenheim",
           "logo": "https://crests.football-data.org/2.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 1,
-        "away": 5
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 3
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -697,10 +697,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 5
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -715,8 +715,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -735,7 +735,7 @@
           "id": 57,
           "name": "Arsenal FC",
           "logo": "https://crests.football-data.org/57.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 66,
@@ -745,14 +745,14 @@
         }
       },
       "goals": {
-        "home": 3,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -767,10 +767,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 3,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -785,8 +785,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -811,18 +811,18 @@
           "id": 115,
           "name": "Udinese Calcio",
           "logo": "https://crests.football-data.org/115.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -837,10 +837,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -855,8 +855,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -875,7 +875,7 @@
           "id": 82,
           "name": "Getafe CF",
           "logo": "https://crests.football-data.org/82.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 88,
@@ -885,14 +885,14 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -907,10 +907,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -925,8 +925,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -945,7 +945,7 @@
           "id": 263,
           "name": "Deportivo Alavés",
           "logo": "https://crests.football-data.org/263.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 285,
@@ -955,14 +955,14 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -977,10 +977,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 0
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -995,8 +995,8 @@
           "city": null
         },
         "status": {
-          "long": "FINISHED",
-          "short": "FT",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -1015,7 +1015,7 @@
           "id": 6,
           "name": "FC Schalke 04",
           "logo": "https://crests.football-data.org/6.png",
-          "winner": true
+          "winner": false
         },
         "away": {
           "id": 18,
@@ -1025,14 +1025,14 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -1047,10 +1047,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
-        "winner": "HOME_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -1065,8 +1065,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -1095,14 +1095,14 @@
         }
       },
       "goals": {
-        "home": 2,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 1,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -1117,10 +1117,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "DRAW"
+        "winner": null
       },
       "source": "football-data.org"
     },
@@ -1135,8 +1135,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "TIMED",
+          "short": "NS",
           "elapsed": null
         }
       },
@@ -1161,18 +1161,18 @@
           "id": 86,
           "name": "Real Madrid CF",
           "logo": "https://crests.football-data.org/86.png",
-          "winner": true
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "regularTime": {
           "home": null,
@@ -1187,10 +1187,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
-        "winner": "AWAY_TEAM"
+        "winner": null
       },
       "source": "football-data.org"
     }
