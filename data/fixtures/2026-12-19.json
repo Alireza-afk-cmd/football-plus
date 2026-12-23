@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-23T00:54:45.064875+03:30",
+  "fetched_at": "2026-12-23T03:59:08.674395+03:30",
   "results": [
     {
       "fixture": {
@@ -193,76 +193,6 @@
         "halftime": {
           "home": 0,
           "away": 1
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 4,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 565896,
-        "date": "2026-12-19T18:00:00+03:30",
-        "timestamp": 1797690600,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2002,
-        "code": "BL1",
-        "name": "Bundesliga",
-        "country": "Germany",
-        "logo": "https://crests.football-data.org/BL1.png",
-        "flag": "https://crests.football-data.org/759.svg",
-        "season": "2026",
-        "round": 14
-      },
-      "teams": {
-        "home": {
-          "id": 3,
-          "name": "Bayer 04 Leverkusen",
-          "logo": "https://crests.football-data.org/3.png",
-          "winner": true
-        },
-        "away": {
-          "id": 19,
-          "name": "Eintracht Frankfurt",
-          "logo": "https://crests.football-data.org/19.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 1
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -489,6 +419,76 @@
         "fulltime": {
           "home": 3,
           "away": 2
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 565896,
+        "date": "2026-12-19T18:00:00+03:30",
+        "timestamp": 1797690600,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2002,
+        "code": "BL1",
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "https://crests.football-data.org/BL1.png",
+        "flag": "https://crests.football-data.org/759.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 3,
+          "name": "Bayer 04 Leverkusen",
+          "logo": "https://crests.football-data.org/3.png",
+          "winner": true
+        },
+        "away": {
+          "id": 19,
+          "name": "Eintracht Frankfurt",
+          "logo": "https://crests.football-data.org/19.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 4,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 4,
+          "away": 1
         },
         "winner": "HOME_TEAM"
       },
@@ -846,7 +846,7 @@
     },
     {
       "fixture": {
-        "id": 565898,
+        "id": 560700,
         "date": "2026-12-19T21:00:00+03:30",
         "timestamp": 1797701400,
         "timezone": "Asia/Tehran",
@@ -861,32 +861,32 @@
         }
       },
       "league": {
-        "id": 2002,
-        "code": "BL1",
-        "name": "Bundesliga",
-        "country": "Germany",
-        "logo": "https://crests.football-data.org/BL1.png",
-        "flag": "https://crests.football-data.org/759.svg",
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
         "season": "2026",
-        "round": 14
+        "round": 16
       },
       "teams": {
         "home": {
-          "id": 721,
-          "name": "RB Leipzig",
-          "logo": "https://crests.football-data.org/721.png",
+          "id": 64,
+          "name": "Liverpool FC",
+          "logo": "https://crests.football-data.org/64.png",
           "winner": true
         },
         "away": {
-          "id": 4,
-          "name": "Borussia Dortmund",
-          "logo": "https://crests.football-data.org/4.png",
+          "id": 73,
+          "name": "Tottenham Hotspur FC",
+          "logo": "https://crests.football-data.org/73.png",
           "winner": false
         }
       },
       "goals": {
         "home": 2,
-        "away": 0
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
@@ -908,7 +908,7 @@
         },
         "fulltime": {
           "home": 2,
-          "away": 0
+          "away": 1
         },
         "winner": "HOME_TEAM"
       },
@@ -986,7 +986,7 @@
     },
     {
       "fixture": {
-        "id": 560700,
+        "id": 565898,
         "date": "2026-12-19T21:00:00+03:30",
         "timestamp": 1797701400,
         "timezone": "Asia/Tehran",
@@ -1001,32 +1001,32 @@
         }
       },
       "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
+        "id": 2002,
+        "code": "BL1",
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "https://crests.football-data.org/BL1.png",
+        "flag": "https://crests.football-data.org/759.svg",
         "season": "2026",
-        "round": 16
+        "round": 14
       },
       "teams": {
         "home": {
-          "id": 64,
-          "name": "Liverpool FC",
-          "logo": "https://crests.football-data.org/64.png",
+          "id": 721,
+          "name": "RB Leipzig",
+          "logo": "https://crests.football-data.org/721.png",
           "winner": true
         },
         "away": {
-          "id": 73,
-          "name": "Tottenham Hotspur FC",
-          "logo": "https://crests.football-data.org/73.png",
+          "id": 4,
+          "name": "Borussia Dortmund",
+          "logo": "https://crests.football-data.org/4.png",
           "winner": false
         }
       },
       "goals": {
         "home": 2,
-        "away": 1
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
@@ -1048,7 +1048,7 @@
         },
         "fulltime": {
           "home": 2,
-          "away": 1
+          "away": 0
         },
         "winner": "HOME_TEAM"
       },
