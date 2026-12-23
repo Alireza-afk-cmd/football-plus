@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-23T13:09:37.430375+03:30",
+  "fetched_at": "2026-12-23T16:07:18.182632+03:30",
   "results": [
     {
       "fixture": {
@@ -146,77 +146,7 @@
     },
     {
       "fixture": {
-        "id": 560694,
-        "date": "2026-12-20T17:30:00+03:30",
-        "timestamp": 1797775200,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 16
-      },
-      "teams": {
-        "home": {
-          "id": 351,
-          "name": "Nottingham Forest FC",
-          "logo": "https://crests.football-data.org/351.png",
-          "winner": true
-        },
-        "away": {
-          "id": 62,
-          "name": "Everton FC",
-          "logo": "https://crests.football-data.org/62.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 558487,
+        "id": 558488,
         "date": "2026-12-20T17:30:00+03:30",
         "timestamp": 1797775200,
         "timezone": "Asia/Tehran",
@@ -242,27 +172,27 @@
       },
       "teams": {
         "home": {
-          "id": 586,
-          "name": "Torino FC",
-          "logo": "https://crests.football-data.org/586.png",
-          "winner": true
+          "id": 454,
+          "name": "Venezia FC",
+          "logo": "https://crests.football-data.org/454.png",
+          "winner": false
         },
         "away": {
-          "id": 104,
-          "name": "Cagliari Calcio",
-          "logo": "https://crests.football-data.org/104.png",
-          "winner": false
+          "id": 5911,
+          "name": "AC Monza",
+          "logo": "https://crests.football-data.org/5911.png",
+          "winner": true
         }
       },
       "goals": {
         "home": 1,
-        "away": 0
+        "away": 2
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
           "home": 1,
-          "away": 0
+          "away": 1
         },
         "regularTime": {
           "home": null,
@@ -278,9 +208,9 @@
         },
         "fulltime": {
           "home": 1,
-          "away": 0
+          "away": 2
         },
-        "winner": "HOME_TEAM"
+        "winner": "AWAY_TEAM"
       },
       "source": "football-data.org"
     },
@@ -426,7 +356,77 @@
     },
     {
       "fixture": {
-        "id": 558488,
+        "id": 560694,
+        "date": "2026-12-20T17:30:00+03:30",
+        "timestamp": 1797775200,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 16
+      },
+      "teams": {
+        "home": {
+          "id": 351,
+          "name": "Nottingham Forest FC",
+          "logo": "https://crests.football-data.org/351.png",
+          "winner": true
+        },
+        "away": {
+          "id": 62,
+          "name": "Everton FC",
+          "logo": "https://crests.football-data.org/62.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 558487,
         "date": "2026-12-20T17:30:00+03:30",
         "timestamp": 1797775200,
         "timezone": "Asia/Tehran",
@@ -452,27 +452,27 @@
       },
       "teams": {
         "home": {
-          "id": 454,
-          "name": "Venezia FC",
-          "logo": "https://crests.football-data.org/454.png",
-          "winner": false
+          "id": 586,
+          "name": "Torino FC",
+          "logo": "https://crests.football-data.org/586.png",
+          "winner": true
         },
         "away": {
-          "id": 5911,
-          "name": "AC Monza",
-          "logo": "https://crests.football-data.org/5911.png",
-          "winner": true
+          "id": 104,
+          "name": "Cagliari Calcio",
+          "logo": "https://crests.football-data.org/104.png",
+          "winner": false
         }
       },
       "goals": {
         "home": 1,
-        "away": 2
+        "away": 0
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
           "home": 1,
-          "away": 1
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -488,9 +488,9 @@
         },
         "fulltime": {
           "home": 1,
-          "away": 2
+          "away": 0
         },
-        "winner": "AWAY_TEAM"
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -846,76 +846,6 @@
     },
     {
       "fixture": {
-        "id": 564789,
-        "date": "2026-12-20T21:00:00+03:30",
-        "timestamp": 1797787800,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2014,
-        "code": "PD",
-        "name": "Primera Division",
-        "country": "Spain",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "flag": "https://crests.football-data.org/760.svg",
-        "season": "2026",
-        "round": 17
-      },
-      "teams": {
-        "home": {
-          "id": 82,
-          "name": "Getafe CF",
-          "logo": "https://crests.football-data.org/82.png",
-          "winner": true
-        },
-        "away": {
-          "id": 88,
-          "name": "Levante UD",
-          "logo": "https://crests.football-data.org/88.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 0
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 0,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 1,
-          "away": 0
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 564790,
         "date": "2026-12-20T21:00:00+03:30",
         "timestamp": 1797787800,
@@ -978,6 +908,76 @@
         },
         "fulltime": {
           "home": 2,
+          "away": 0
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 564789,
+        "date": "2026-12-20T21:00:00+03:30",
+        "timestamp": 1797787800,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2014,
+        "code": "PD",
+        "name": "Primera Division",
+        "country": "Spain",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": "2026",
+        "round": 17
+      },
+      "teams": {
+        "home": {
+          "id": 82,
+          "name": "Getafe CF",
+          "logo": "https://crests.football-data.org/82.png",
+          "winner": true
+        },
+        "away": {
+          "id": 88,
+          "name": "Levante UD",
+          "logo": "https://crests.football-data.org/88.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 0
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 1,
           "away": 0
         },
         "winner": "HOME_TEAM"
