@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-26T04:00:23.261926+03:30",
+  "fetched_at": "2026-12-26T07:01:44.384668+03:30",
   "results": [
     {
       "fixture": {
@@ -76,7 +76,7 @@
     },
     {
       "fixture": {
-        "id": 560711,
+        "id": 560708,
         "date": "2026-12-26T18:30:00+03:30",
         "timestamp": 1798297200,
         "timezone": "Asia/Tehran",
@@ -102,15 +102,15 @@
       },
       "teams": {
         "home": {
-          "id": 349,
-          "name": "Ipswich Town FC",
-          "logo": "https://crests.football-data.org/349.png",
+          "id": 63,
+          "name": "Fulham FC",
+          "logo": "https://crests.football-data.org/63.png",
           "winner": false
         },
         "away": {
-          "id": 402,
-          "name": "Brentford FC",
-          "logo": "https://crests.football-data.org/402.png",
+          "id": 397,
+          "name": "Brighton & Hove Albion FC",
+          "logo": "https://crests.football-data.org/397.png",
           "winner": false
         }
       },
@@ -286,7 +286,7 @@
     },
     {
       "fixture": {
-        "id": 560708,
+        "id": 560711,
         "date": "2026-12-26T18:30:00+03:30",
         "timestamp": 1798297200,
         "timezone": "Asia/Tehran",
@@ -312,15 +312,15 @@
       },
       "teams": {
         "home": {
-          "id": 63,
-          "name": "Fulham FC",
-          "logo": "https://crests.football-data.org/63.png",
+          "id": 349,
+          "name": "Ipswich Town FC",
+          "logo": "https://crests.football-data.org/349.png",
           "winner": false
         },
         "away": {
-          "id": 397,
-          "name": "Brighton & Hove Albion FC",
-          "logo": "https://crests.football-data.org/397.png",
+          "id": 402,
+          "name": "Brentford FC",
+          "logo": "https://crests.football-data.org/402.png",
           "winner": false
         }
       },
