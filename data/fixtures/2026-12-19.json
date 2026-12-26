@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-26T15:58:33.411077+03:30",
+  "fetched_at": "2026-12-26T18:51:48.703232+03:30",
   "results": [
     {
       "fixture": {
@@ -216,6 +216,76 @@
     },
     {
       "fixture": {
+        "id": 565901,
+        "date": "2026-12-19T18:00:00+03:30",
+        "timestamp": 1797690600,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2002,
+        "code": "BL1",
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "https://crests.football-data.org/BL1.png",
+        "flag": "https://crests.football-data.org/759.svg",
+        "season": "2026",
+        "round": 14
+      },
+      "teams": {
+        "home": {
+          "id": 16,
+          "name": "FC Augsburg",
+          "logo": "https://crests.football-data.org/16.png",
+          "winner": true
+        },
+        "away": {
+          "id": 29,
+          "name": "SC Paderborn 07",
+          "logo": "https://crests.football-data.org/29.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 2
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 2
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
         "id": 565899,
         "date": "2026-12-19T18:00:00+03:30",
         "timestamp": 1797690600,
@@ -356,76 +426,6 @@
     },
     {
       "fixture": {
-        "id": 565901,
-        "date": "2026-12-19T18:00:00+03:30",
-        "timestamp": 1797690600,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2002,
-        "code": "BL1",
-        "name": "Bundesliga",
-        "country": "Germany",
-        "logo": "https://crests.football-data.org/BL1.png",
-        "flag": "https://crests.football-data.org/759.svg",
-        "season": "2026",
-        "round": 14
-      },
-      "teams": {
-        "home": {
-          "id": 16,
-          "name": "FC Augsburg",
-          "logo": "https://crests.football-data.org/16.png",
-          "winner": true
-        },
-        "away": {
-          "id": 29,
-          "name": "SC Paderborn 07",
-          "logo": "https://crests.football-data.org/29.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 2
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 0,
-          "away": 1
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 3,
-          "away": 2
-        },
-        "winner": "HOME_TEAM"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 565896,
         "date": "2026-12-19T18:00:00+03:30",
         "timestamp": 1797690600,
@@ -488,6 +488,76 @@
         },
         "fulltime": {
           "home": 4,
+          "away": 1
+        },
+        "winner": "HOME_TEAM"
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 560696,
+        "date": "2026-12-19T18:30:00+03:30",
+        "timestamp": 1797692400,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "FINISHED",
+          "short": "FT",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2021,
+        "code": "PL",
+        "name": "Premier League",
+        "country": "England",
+        "logo": "https://crests.football-data.org/PL.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": "2026",
+        "round": 16
+      },
+      "teams": {
+        "home": {
+          "id": 65,
+          "name": "Manchester City FC",
+          "logo": "https://crests.football-data.org/65.png",
+          "winner": true
+        },
+        "away": {
+          "id": 322,
+          "name": "Hull City AFC",
+          "logo": "https://crests.football-data.org/322.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 2,
           "away": 1
         },
         "winner": "HOME_TEAM"
@@ -631,76 +701,6 @@
           "away": 1
         },
         "winner": "DRAW"
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 560696,
-        "date": "2026-12-19T18:30:00+03:30",
-        "timestamp": 1797692400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "FINISHED",
-          "short": "FT",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2021,
-        "code": "PL",
-        "name": "Premier League",
-        "country": "England",
-        "logo": "https://crests.football-data.org/PL.png",
-        "flag": "https://crests.football-data.org/770.svg",
-        "season": "2026",
-        "round": 16
-      },
-      "teams": {
-        "home": {
-          "id": 65,
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png",
-          "winner": true
-        },
-        "away": {
-          "id": 322,
-          "name": "Hull City AFC",
-          "logo": "https://crests.football-data.org/322.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": 1,
-          "away": 0
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": 2,
-          "away": 1
-        },
-        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
