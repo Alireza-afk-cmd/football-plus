@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2026-12-27T21:09:47.925989+03:30",
+  "fetched_at": "2026-12-28T01:14:20.550241+03:30",
   "results": [
     {
       "fixture": {
@@ -85,8 +85,8 @@
           "city": null
         },
         "status": {
-          "long": "IN_PLAY",
-          "short": "LIVE",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -105,7 +105,7 @@
           "id": 66,
           "name": "Manchester United FC",
           "logo": "https://crests.football-data.org/66.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 351,
@@ -115,7 +115,7 @@
         }
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "score": {
@@ -137,10 +137,10 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
+          "home": 2,
           "away": 0
         },
-        "winner": "DRAW"
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     },
@@ -155,8 +155,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -185,14 +185,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -207,10 +207,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
-        "winner": null
+        "winner": "DRAW"
       },
       "source": "football-data.org"
     }
