@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2027-01-01T22:46:27.497613+03:30",
+  "fetched_at": "2027-01-02T05:16:19.111781+03:30",
   "results": [
     {
       "fixture": {
@@ -15,8 +15,8 @@
           "city": null
         },
         "status": {
-          "long": "TIMED",
-          "short": "NS",
+          "long": "FINISHED",
+          "short": "FT",
           "elapsed": null
         }
       },
@@ -35,7 +35,7 @@
           "id": 341,
           "name": "Leeds United FC",
           "logo": "https://crests.football-data.org/341.png",
-          "winner": false
+          "winner": true
         },
         "away": {
           "id": 62,
@@ -45,14 +45,14 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
         "duration": "REGULAR",
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "regularTime": {
           "home": null,
@@ -67,10 +67,10 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
-        "winner": null
+        "winner": "HOME_TEAM"
       },
       "source": "football-data.org"
     }
