@@ -2,7 +2,7 @@
   "date": "2027-01-03",
   "timezone": "Asia/Tehran",
   "provider": "football-data.org",
-  "fetched_at": "2027-01-02T05:16:19.111781+03:30",
+  "fetched_at": "2027-01-02T13:17:49.452428+03:30",
   "results": [
     {
       "fixture": {
@@ -111,76 +111,6 @@
           "id": 559,
           "name": "Sevilla FC",
           "logo": "https://crests.football-data.org/559.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
-        "id": 558470,
-        "date": "2027-01-03T17:30:00+03:30",
-        "timestamp": 1798984800,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2019,
-        "code": "SA",
-        "name": "Serie A",
-        "country": "Italy",
-        "logo": "https://crests.football-data.org/c111.png",
-        "flag": "https://crests.football-data.org/784.svg",
-        "season": "2026",
-        "round": 17
-      },
-      "teams": {
-        "home": {
-          "id": 7397,
-          "name": "Como 1907",
-          "logo": "https://crests.football-data.org/7397.png",
-          "winner": false
-        },
-        "away": {
-          "id": 5890,
-          "name": "US Lecce",
-          "logo": "https://crests.football-data.org/5890.png",
           "winner": false
         }
       },
@@ -391,6 +321,76 @@
           "id": 67,
           "name": "Newcastle United FC",
           "logo": "https://crests.football-data.org/67.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 558470,
+        "date": "2027-01-03T17:30:00+03:30",
+        "timestamp": 1798984800,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2019,
+        "code": "SA",
+        "name": "Serie A",
+        "country": "Italy",
+        "logo": "https://crests.football-data.org/c111.png",
+        "flag": "https://crests.football-data.org/784.svg",
+        "season": "2026",
+        "round": 17
+      },
+      "teams": {
+        "home": {
+          "id": 7397,
+          "name": "Como 1907",
+          "logo": "https://crests.football-data.org/7397.png",
+          "winner": false
+        },
+        "away": {
+          "id": 5890,
+          "name": "US Lecce",
+          "logo": "https://crests.football-data.org/5890.png",
           "winner": false
         }
       },
@@ -776,76 +776,6 @@
     },
     {
       "fixture": {
-        "id": 564801,
-        "date": "2027-01-03T21:00:00+03:30",
-        "timestamp": 1798997400,
-        "timezone": "Asia/Tehran",
-        "venue": {
-          "name": null,
-          "city": null
-        },
-        "status": {
-          "long": "TIMED",
-          "short": "NS",
-          "elapsed": null
-        }
-      },
-      "league": {
-        "id": 2014,
-        "code": "PD",
-        "name": "Primera Division",
-        "country": "Spain",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "flag": "https://crests.football-data.org/760.svg",
-        "season": "2026",
-        "round": 18
-      },
-      "teams": {
-        "home": {
-          "id": 5335,
-          "name": "Real Racing Club de Santander",
-          "logo": "https://crests.football-data.org/5335.png",
-          "winner": false
-        },
-        "away": {
-          "id": 77,
-          "name": "Athletic Club",
-          "logo": "https://crests.football-data.org/77.png",
-          "winner": false
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "duration": "REGULAR",
-        "halftime": {
-          "home": null,
-          "away": null
-        },
-        "regularTime": {
-          "home": null,
-          "away": null
-        },
-        "extraTime": {
-          "home": null,
-          "away": null
-        },
-        "penalties": {
-          "home": null,
-          "away": null
-        },
-        "fulltime": {
-          "home": null,
-          "away": null
-        },
-        "winner": null
-      },
-      "source": "football-data.org"
-    },
-    {
-      "fixture": {
         "id": 564802,
         "date": "2027-01-03T21:00:00+03:30",
         "timestamp": 1798997400,
@@ -916,9 +846,9 @@
     },
     {
       "fixture": {
-        "id": 559585,
-        "date": "2027-01-03T23:15:00+03:30",
-        "timestamp": 1799005500,
+        "id": 564801,
+        "date": "2027-01-03T21:00:00+03:30",
+        "timestamp": 1798997400,
         "timezone": "Asia/Tehran",
         "venue": {
           "name": null,
@@ -931,26 +861,26 @@
         }
       },
       "league": {
-        "id": 2015,
-        "code": "FL1",
-        "name": "Ligue 1",
-        "country": "France",
-        "logo": "https://crests.football-data.org/FL1.png",
-        "flag": "https://crests.football-data.org/773.svg",
+        "id": 2014,
+        "code": "PD",
+        "name": "Primera Division",
+        "country": "Spain",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "flag": "https://crests.football-data.org/760.svg",
         "season": "2026",
-        "round": 15
+        "round": 18
       },
       "teams": {
         "home": {
-          "id": 546,
-          "name": "Racing Club de Lens",
-          "logo": "https://crests.football-data.org/546.png",
+          "id": 5335,
+          "name": "Real Racing Club de Santander",
+          "logo": "https://crests.football-data.org/5335.png",
           "winner": false
         },
         "away": {
-          "id": 524,
-          "name": "Paris Saint-Germain FC",
-          "logo": "https://crests.football-data.org/524.png",
+          "id": 77,
+          "name": "Athletic Club",
+          "logo": "https://crests.football-data.org/77.png",
           "winner": false
         }
       },
@@ -1021,6 +951,76 @@
           "id": 109,
           "name": "Juventus FC",
           "logo": "https://crests.football-data.org/109.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "duration": "REGULAR",
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "winner": null
+      },
+      "source": "football-data.org"
+    },
+    {
+      "fixture": {
+        "id": 559585,
+        "date": "2027-01-03T23:15:00+03:30",
+        "timestamp": 1799005500,
+        "timezone": "Asia/Tehran",
+        "venue": {
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "TIMED",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 2015,
+        "code": "FL1",
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "https://crests.football-data.org/FL1.png",
+        "flag": "https://crests.football-data.org/773.svg",
+        "season": "2026",
+        "round": 15
+      },
+      "teams": {
+        "home": {
+          "id": 546,
+          "name": "Racing Club de Lens",
+          "logo": "https://crests.football-data.org/546.png",
+          "winner": false
+        },
+        "away": {
+          "id": 524,
+          "name": "Paris Saint-Germain FC",
+          "logo": "https://crests.football-data.org/524.png",
           "winner": false
         }
       },
